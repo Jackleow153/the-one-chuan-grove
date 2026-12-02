@@ -4,7 +4,7 @@
 
 Also known as: Chuan Grove Residences, Chuan Grove condo, Chuan Grove GLS, Chuan Lane, Lorong Chuan new launch and Lorong Chuan condo. One Chuan Grove is the official name. It is built on Chuan Grove GLS Parcels 1 and 2; the third Chuan Grove site (Reserve List, 27 Oct 2026) is separate and unsold.
 
-Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Reported (preliminary or third-party, may change) or Estimate.
+Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Reported (preliminary or third-party, may change; "Reported, single source" means only one source so far) or Estimate.
 
 ## Key facts
 - Name: One Chuan Grove [Confirmed]
@@ -14,19 +14,21 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Parcel 1: 170,409 sq ft; $703.60m; $1,376 psf ppr; 7 bids; tender closed 8 Jul 2025 [Confirmed]
 - Parcel 1 award: Awarded 17 Jul 2025 [Confirmed]
 - Parcel 2: 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 [Confirmed]
-- Combined GFA: 979,924 sq ft; in-principle amalgamation approval; construction from 2H 2026 [Confirmed]
+- Combined GFA: 979,924 sq ft; in-principle amalgamation approval [Confirmed]
+- Construction start: expected 3Q 2026 (Sing Holdings 1H2026 results, 12 Aug 2026); stage of completion nil at 30 Jun 2026; no start of works announced as of 2 Dec 2026 [Confirmed]
+- Expected completion (developer): 2030 (Sing Holdings 1H2026 results, 12 Aug 2026) [Confirmed]
 - Blended land rate: $1,355 psf ppr (our division of total price by GFA) [Estimate]
 - Homes: 1,056 apartments; one 24-storey and four 27-storey blocks [Confirmed]
 - Expected launch: February 2027 (Huttons, via EdgeProp) [Reported]
-- Preview / booking: 13 Feb / 27 Feb 2027 (developer preliminary information as reported) [Reported]
+- Preview / booking: 13 Feb / 27 Feb 2027 (developer preliminary information as reported) [Reported, single source]
 - Unit sizes: 474 – 1,561 sq ft; shops 409 sq ft [Confirmed]
 - Other uses: 7 shops, 1 childcare centre [Confirmed]
-- Unit mix: 1BR 3 · 2BR 471 · 3BR 315 · 4BR 240 · 5BR 27 [Reported]
-- Facilities (partial): 1,300 sq ft gym, 2 golf simulators, indoor air-conditioned badminton/pickleball court; 5BR with private lift; childcare ≈10,000 sq ft [Reported]
+- Unit mix: 1BR 3 · 2BR 471 · 3BR 315 · 4BR 240 · 5BR 27 [Reported, single source]
+- Facilities (partial): 1,300 sq ft gym, 2 golf simulators, indoor air-conditioned badminton/pickleball court; 5BR with private lift; childcare ≈10,000 sq ft [Reported, single source]
 - Type codes: 18 estimated codes in PropNex OCG Insider's Guide 1.2 (as of 5 Nov 2026), subject to authority approval: 3BR 54×807, 78×840, 78×893 sq ft; 2BR Premium 646 sq ft split 54 and 155; 4BR luxury private lift 1,356 sq ft split 54 and 27. Counts still sum to 1,056. Not official floor plans. [Reported]
-- Layouts: 11 layouts: 2BR 48 / Premium 209 / Premium+Study 214; 3BR 210 / Premium 24 / Premium+Flexi 81; 4BR 51 / Premium 108 / Luxury 81; 5BR Luxury 27; 1BR 3 [Reported]
-- Facilities (full list): 50 m lap pool, spa and relaxation pools, hot/cold baths, steam room, tennis, 2 padel, outdoor pickleball, indoor badminton/pickleball, 2 golf simulators, 1,300 sq ft gym, Pilates and yoga studios, 800 m jogging path, 2 private dining rooms, 4 gourmet pavilions [Reported]
-- Car park: About 800 lots [Reported]
+- Layouts: 11 layouts: 2BR 48 / Premium 209 / Premium+Study 214; 3BR 210 / Premium 24 / Premium+Flexi 81; 4BR 51 / Premium 108 / Luxury 81; 5BR Luxury 27; 1BR 3 [Reported, single source]
+- Facilities (full list): 50 m lap pool, spa and relaxation pools, hot/cold baths, steam room, tennis, 2 padel, outdoor pickleball, indoor badminton/pickleball, 2 golf simulators, 1,300 sq ft gym, Pilates and yoga studios, 800 m jogging path, 2 private dining rooms, 4 gourmet pavilions [Reported, single source]
+- Car park: About 800 lots [Reported, single source]
 - Showflat: Youngberg Terrace, near Woodleigh MRT (one marketing source). PropNex OCG Insider's Guide 1.2 (5 Nov 2026) says the showflat is not on the actual site and only dates the preview as February 2027; it does not name the street or 13 and 27 February. [Reported]
 - Basement car parks: 2 (reported from project signboard) [Reported]
 - Consultants: Architect P&T Consultants; builder Kimly Construction (reported from project signboard) [Reported]
@@ -38,7 +40,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]
 - Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]
 - Reserve List site: 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 [Confirmed]
-- Chuan Park resale: Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 [Reported]
+- Chuan Park resale: Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 [Reported, single source]
 - Jack's price bands: Good value ≤ $2,860 psf; Fair $2,860–3,000; Stretch > $3,000 (3-bedroom basis; from our sellingsgproperty.com analysis, 26 Nov 2026) [Estimate]
 - Buying through an agent: Same developer list price; developer pays the agent's commission; buyers pay no agent fee. Not stated on the Sing Holdings project page. [Reported]
 
@@ -59,21 +61,21 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 
 ## Pages
 - [One Chuan Grove: Price List, Floor Plans & Showflat (Nov 2026)](https://the-one-chuan-grove.sg/): One Chuan Grove, Lorong Chuan (D19): 1,056 homes by Sing Holdings & Sunway, ≈400 m to the MRT, preview Feb 2027. Get the developer price list first. Same price as buying direct, no agent fee.
-- [One Chuan Grove Launch Date: Preview, Booking Day & Timeline (2027)](https://the-one-chuan-grove.sg/launch-date/): One Chuan Grove launch: expected February 2027, preview reported for 13 Feb and booking day 27 Feb 2027. Full timeline from the 2025 land tenders to TOP around 2030.
+- [One Chuan Grove Launch Date: Preview, Booking Day & Timeline](https://the-one-chuan-grove.sg/launch-date/): One Chuan Grove launch: expected February 2027, preview reported for 13 Feb and booking day 27 Feb 2027. Full timeline from the 2025 land tenders to TOP around 2030.
 - [One Chuan Grove Price: Expected PSF, Land Cost & Estimates](https://the-one-chuan-grove.sg/price/): One Chuan Grove price analysis: land at $1,355 psf ppr, analyst range $2,600–$2,850 psf, estimated prices from $1.23m for a 1-bedroom. Compared with Chuan Park, The Orie and Thomson Reserve.
 - [One Chuan Grove Floor Plans & Unit Mix (474–1,561 sq ft)](https://the-one-chuan-grove.sg/floor-plans/): One Chuan Grove floor plans and unit mix: 1,056 homes, 471 two-bed, 315 three-bed, 240 four-bed, 27 five-bed, 474 to 1,561 sq ft. Who each type suits and what to check when official plans release.
 - [One Chuan Grove Location: Lorong Chuan MRT, Schools & Amenities](https://the-one-chuan-grove.sg/location/): Where One Chuan Grove is: Chuan Grove off Lorong Chuan, D19. ≈400 m to Lorong Chuan MRT (CC14), one stop to Serangoon and Bishan, beside the CTE, near NTP+, NEX and top primary schools.
 - [One Chuan Grove Developer: Sing Holdings & Sunway Joint Venture](https://the-one-chuan-grove.sg/developer/): One Chuan Grove is developed by Chuan Grove Pte Ltd: Sing Holdings Residential 65%, Sunway Developments 35%. Track records, land bids and what the partnership means for buyers.
 - [One Chuan Grove Review: Pros, Cons, Risks & Who Should Buy (2026)](https://the-one-chuan-grove.sg/review/): Independent One Chuan Grove review by a CEA-registered agent: verdict, pros and cons, eight risks, who it suits and who should pass. Evidence-first, every figure sourced.
-- [One Chuan Grove vs Chuan Park: Price, Size, MRT & Completion Compared](https://the-one-chuan-grove.sg/vs-chuan-park/): One Chuan Grove vs Chuan Park side by side: 1,056 vs 916 homes, expected $2,600–2,850 psf vs $2,594 psf achieved, MRT distance, lease start, completion and who each suits.
+- [One Chuan Grove vs Chuan Park: Price, Size, MRT & Completion](https://the-one-chuan-grove.sg/vs-chuan-park/): One Chuan Grove vs Chuan Park side by side: 1,056 vs 916 homes, expected $2,600–2,850 psf vs $2,594 psf achieved, MRT distance, lease start, completion and who each suits.
 - [Chuan Grove GLS Sites: One Chuan Grove & the 2026 Reserve Site](https://the-one-chuan-grove.sg/chuan-grove-gls/): Chuan Grove explained: the two 2025 GLS parcels that became One Chuan Grove ($1.33b, 1,056 homes) and the third Chuan Grove Reserve List site released by URA on 27 Oct 2026 (≈930 homes).
 - [One Chuan Grove Affordability & Stamp Duty Calculator](https://the-one-chuan-grove.sg/calculators/): Which One Chuan Grove units can you afford? Check your budget under TDSR and LTV rules, then estimate any unit's price, stamp duty and progressive payments.
 - [One Chuan Grove Showflat: Location, Preview Dates & Appointment](https://the-one-chuan-grove.sg/showflat/): One Chuan Grove showflat: preview planned from 13 Feb 2027, reported at Youngberg Terrace near Woodleigh MRT. How appointments, cheques, the ballot and booking day work, and what to bring.
 - [One Chuan Grove E-Brochure & Floor Plan PDF](https://the-one-chuan-grove.sg/e-brochure/): One Chuan Grove e-brochure and floor plan PDF: expected at the 13 Feb 2027 preview. What it will contain, what is already confirmed, and how to get it the day it is released.
-- [One Chuan Grove Site Plan & Facilities: 5 Blocks, Shops, Childcare](https://the-one-chuan-grove.sg/site-plan/): One Chuan Grove site plan and facilities: 326,640 sq ft site, one 24-storey and four 27-storey blocks, 7 shops, childcare centre, gym, golf simulators and an indoor badminton/pickleball court.
-- [One Chuan Grove vs Thomson Reserve: Price, Unit Mix & Who Should Buy](https://the-one-chuan-grove.sg/vs-thomson-reserve/): Missed Thomson Reserve? Compare it with One Chuan Grove: 1,268 vs 1,056 homes, ≈$2,900 psf vs an expected $2,600–2,850, and 41% vs 53% family-sized units. Sourced side-by-side.
-- [One Chuan Grove Facilities: 50 m Pool, Padel, Tennis, Golf Simulators](https://the-one-chuan-grove.sg/facilities/): One Chuan Grove facilities list: 50 m lap pool, spa pool, tennis, 2 padel courts, pickleball, indoor badminton, 2 golf simulators, 1,300 sq ft gym, private dining, 7 shops and a childcare centre.
-- [Schools Near One Chuan Grove: Primary Schools Within 1 km & P1 Rules](https://the-one-chuan-grove.sg/schools/): Schools near One Chuan Grove: St. Gabriel's, CHIJ Our Lady of Good Counsel, Yangzheng and Kuo Chuan Presbyterian reported within 1 km, plus Nanyang JC and the Australian International School. How P1 distance priority works.
+- [One Chuan Grove Site Plan: 5 Blocks, Shops & Childcare Centre](https://the-one-chuan-grove.sg/site-plan/): One Chuan Grove site plan and facilities: 326,640 sq ft site, one 24-storey and four 27-storey blocks, 7 shops, childcare centre, gym, golf simulators and an indoor badminton/pickleball court.
+- [One Chuan Grove vs Thomson Reserve: Price & Unit Mix Compared](https://the-one-chuan-grove.sg/vs-thomson-reserve/): Missed Thomson Reserve? Compare it with One Chuan Grove: 1,268 vs 1,056 homes, ≈$2,900 psf vs an expected $2,600–2,850, and 41% vs 53% family-sized units. Sourced side-by-side.
+- [One Chuan Grove Facilities: 50 m Pool, Padel, Tennis & Golf](https://the-one-chuan-grove.sg/facilities/): One Chuan Grove facilities list: 50 m lap pool, spa pool, tennis, 2 padel courts, pickleball, indoor badminton, 2 golf simulators, 1,300 sq ft gym, private dining, 7 shops and a childcare centre.
+- [Schools Near One Chuan Grove: Primary Schools Within 1 km](https://the-one-chuan-grove.sg/schools/): Schools near One Chuan Grove: St. Gabriel's, CHIJ Our Lady of Good Counsel, Yangzheng and Kuo Chuan Presbyterian reported within 1 km, plus Nanyang JC and the Australian International School. How P1 distance priority works.
 - [One Chuan Grove Balance Units Chart: Units Available by Type](https://the-one-chuan-grove.sg/balance-units/): One Chuan Grove balance units: all 1,056 homes available until booking day on 27 Feb 2027. Units by type (3 · 471 · 315 · 240 · 27) and what Thomson Reserve's launch suggests will sell first.
 - [One Chuan Grove Latest News & Updates](https://the-one-chuan-grove.sg/news/): One Chuan Grove latest news: facilities list, unit mix, developer confirmations, launch date, Chuan Park and Thomson Reserve sales, and the third Chuan Grove site. Dated and sourced.
 - [One Chuan Grove Fact Ledger: Every Figure, Its Source and Status](https://the-one-chuan-grove.sg/facts/): Every published One Chuan Grove fact with its source and a Confirmed / Reported / Estimate label: land prices, GFA, units, launch dates, MRT distance, comparables.
@@ -229,7 +231,7 @@ Preview reported from Saturday 13 February, booking day Saturday 27 February
 
 What to have ready: loan approval, stamp duty plan and a ranked list of stacks
 
-Completion around 2030, with construction under way since the second half of 2026
+Completion expected in 2030; Sing Holdings guided construction to start in 3Q 2026
 
 Explore the launch timeline
 
@@ -335,7 +337,7 @@ Every row is traced to its source on the fact ledger.
  | Other uses | 7 shops of 409 sq ft, 1 childcare centre Confirmed
  | Nearest MRT | Lorong Chuan CC14, about 400 m Confirmed
  | Expected launch | February 2027 Reported
- | Completion | Around 2030 Reported
+ | Completion | 2030, the developer's expected date Confirmed
  | Price | Not released; analyst range $2,600 – $2,850 psf Estimate
 
 Set the record straight
@@ -370,7 +372,7 @@ What is One Chuan Grove?One Chuan Grove is a 99-year leasehold condominium of 1,
 
 Is One Chuan Grove the same as the Chuan Grove GLS site?Yes, for the two parcels awarded in 2025. One Chuan Grove sits on Chuan Grove Parcel 1 (awarded July 2025) and Parcel 2 (awarded September 2025). It is not the separate 930-unit Chuan Grove Reserve List site URA released on 27 October 2026, which has not been sold.
 
-When does One Chuan Grove launch?The launch is expected in February 2027. Third-party reports of the developer's preliminary plan put the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
+When does One Chuan Grove launch?The launch is expected in February 2027. A single agent marketing source, relaying the developer's preliminary plan, puts the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
 
 How much will One Chuan Grove cost?No price list has been released. Analyst estimates range from about $2,600 to $2,850 psf, which would put a 474 sq ft 1-bedroom at roughly $1.23m to $1.35m and an 807 to 1,001 sq ft 3-bedroom at roughly $2.10m to $2.85m.
 
@@ -421,10 +423,10 @@ Takes 10 seconds. Same price as buying direct; buyers pay no agent fee. Register
 # When does One Chuan Grove launch?
 URL: https://the-one-chuan-grove.sg/launch-date/
 
-One Chuan Grove is expected to launch in February 2027. The developer's preliminary plan, as reported, puts the showflat preview from 13 February and booking day on 27 February 2027. Neither date has been formally confirmed.
+One Chuan Grove is expected to launch in February 2027. The developer's preliminary plan, as reported by a single marketing source, puts the showflat preview from 13 February and booking day on 27 February 2027. Neither date has been formally confirmed.
 
 Short answer
-Preview from Saturday 13 February 2027, booking day Saturday 27 February 2027. Both dates are reported, not confirmed; Huttons' CEO separately told EdgeProp in October 2026 that the project is planned for a February 2027 launch.
+Preview from Saturday 13 February 2027, booking day Saturday 27 February 2027. Both dates come from a single marketing source and are not confirmed; Huttons' CEO separately told EdgeProp in October 2026 that the project is planned for a February 2027 launch.
 
 Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may changeEstimate Analyst range or our arithmetic
 
@@ -467,13 +469,13 @@ Cash or CPF for the 5% option fee on the day, and the next 15% plus stamp duty w
 A ranked shortlist of stacks, with a view on which face the CTE and which face the low-rise Chiltern landed estate.
 
 ## Questions about the launch
-When is the One Chuan Grove launch date?One Chuan Grove is expected to launch in February 2027. Reports of the developer's preliminary plan give a preview from 13 February 2027 and booking day on 27 February 2027. These dates are not yet confirmed by the developer.
+When is the One Chuan Grove launch date?One Chuan Grove is expected to launch in February 2027. A single marketing source relaying the developer's preliminary plan gives a preview from 13 February 2027 and booking day on 27 February 2027. These dates are not yet confirmed by the developer.
 
 When will the One Chuan Grove price list be released?Price lists for Singapore new launches are usually released at or just before the preview. Expect it around the preview in mid-February 2027.
 
 How much is the booking fee for One Chuan Grove?Under Singapore's Progressive Payment Scheme the buyer pays 5% of the price when the Option to Purchase is granted on booking day, then 15% (less the 5%) on exercising the Sale and Purchase Agreement within 8 weeks.
 
-When will One Chuan Grove be completed?Construction started in the second half of 2026. A typical build of about four years points to completion around 2030; project signboard information reported by third parties gives an expected completion date of 16 July 2030.
+When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Project signboard information reported by third parties gives an expected completion date of 16 July 2030.
 
 ## Sources
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
@@ -604,7 +606,7 @@ Figures were checked against these sources on 11 November 2026. Spotted somethin
 # One Chuan Grove floor plans and unit mix
 URL: https://the-one-chuan-grove.sg/floor-plans/
 
-One Chuan Grove has 1,056 homes from 474 to 1,561 sq ft. Two-bedrooms make up 45% of the project, three- and four-bedrooms 53%, and there are only three one-bedroom units. Official floor plans are released at the preview on 13 February 2027.
+One Chuan Grove has 1,056 homes from 474 to 1,561 sq ft. Two-bedrooms make up 45% of the project, three- and four-bedrooms 53%, and there are only three one-bedroom units. Official floor plans are expected at the February 2027 preview; the unit mix so far comes from a single marketing source.
 
 Short answer
 Mostly 2- to 4-bedroom homes from 581 to 1,356 sq ft. Only 3 one-bedroom units and 27 five-bedroom units. Sizes are confirmed by the developer; the unit counts are reported and may change.
@@ -694,7 +696,7 @@ Study and flexi rooms. Confirm windows and ventilation if you plan to use one as
 Bin centres, substations and the childcare drop-off. These show on the site plan, not the unit plan.
 
 ## Questions about floor plans
-What unit types does One Chuan Grove have?One to five bedrooms. The reported mix is 3 one-bedroom, 471 two-bedroom (including study and premium layouts), 315 three-bedroom (including flexi), 240 four-bedroom and 27 five-bedroom units, a total of 1,056.
+What unit types does One Chuan Grove have?One to five bedrooms. The reported mix, from a single marketing source, is 3 one-bedroom, 471 two-bedroom (including study and premium layouts), 315 three-bedroom (including flexi), 240 four-bedroom and 27 five-bedroom units, a total of 1,056.
 
 What are the One Chuan Grove unit sizes?474 sq ft to 1,561 sq ft, according to the developer's project page. By type: about 474 sq ft for 1-bedroom, 581 to 710 sq ft for 2-bedroom, 807 to 1,001 sq ft for 3-bedroom, 1,076 to 1,356 sq ft for 4-bedroom and about 1,561 sq ft for 5-bedroom.
 
@@ -1151,7 +1153,7 @@ URL: https://the-one-chuan-grove.sg/showflat/
 The One Chuan Grove showflat preview is planned from 13 February 2027, by appointment. It is reported to be on Youngberg Terrace, near Woodleigh MRT, not on the Chuan Grove site. Booking day is planned for 27 February 2027.
 
 Short answer
-Preview from Saturday 13 February 2027, by appointment. Reported location: Youngberg Terrace, near Woodleigh MRT (NE11). Booking day Saturday 27 February 2027. All three details are preliminary.
+Preview from Saturday 13 February 2027, by appointment. Reported location: Youngberg Terrace, near Woodleigh MRT (NE11). Booking day Saturday 27 February 2027. All three details are preliminary and rest on a single marketing source.
 
 Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may changeEstimate Analyst range or our arithmetic
 
@@ -1161,7 +1163,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Appointments | 13 to 23 February 2027 Reported
  | Booking day | Saturday 27 February 2027 Reported
  | Location | Youngberg Terrace, near Woodleigh MRT (one marketing source; confirm with your appointment) Reported
- | On the project site? | No; Chuan Grove is under construction Confirmed
+ | On the project site? | No; it is reported to be off-site Reported
  | Entry | By appointment only Reported
 
 ## How the preview and booking day work
@@ -1219,7 +1221,7 @@ Figures were checked against these sources on 11 November 2026. Spotted somethin
 # One Chuan Grove e-brochure
 URL: https://the-one-chuan-grove.sg/e-brochure/
 
-The official One Chuan Grove e-brochure has not been released yet. It is expected with the preview on 13 February 2027. Register below and it's sent to you the day it is out, with the floor plans and price list.
+The official One Chuan Grove e-brochure has not been released yet. It is expected with the preview in February 2027. Register below and it's sent to you the day it is out, with the floor plans and price list.
 
 Short answer
 Not released yet. Expected at the 13 February 2027 preview. Anything called an 'official brochure' before then is a marketing summary, not the developer's sales document.
@@ -1389,7 +1391,7 @@ Figures were checked against these sources on 11 November 2026. Spotted somethin
 # One Chuan Grove facilities
 URL: https://the-one-chuan-grove.sg/facilities/
 
-One Chuan Grove's reported facilities include a 50 m lap pool, a tennis court, two padel courts, two golf simulators and a 1,300 sq ft gym, with 7 shops and a childcare centre on site. The list was released in October 2026; the sales brochure will confirm it.
+One Chuan Grove's reported facilities include a 50 m lap pool, a tennis court, two padel courts, two golf simulators and a 1,300 sq ft gym, with 7 shops and a childcare centre on site. The list comes from a single source, marketing sites relaying the developer's October 2026 release; the sales brochure will confirm it.
 
 Short answer
 About 20 facilities across pools, courts, fitness and dining, plus 7 shops and a childcare centre. Shops and childcare are confirmed by the developer; the rest is reported from marketing sites and may change.
@@ -1398,7 +1400,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
 
 ## Facilities by category Reported
 
-Shops and childcare: Sing Holdings (Confirmed). Others: marketing-site reports of the developer's October 2026 release (Reported). Car park lots: one source. | | Category | Facilities
+Shops and childcare: Sing Holdings (Confirmed). Others: marketing-site reports of the developer's October 2026 release (Reported). Facilities and car park lots: single source, not yet confirmed by the developer or the press. | | Category | Facilities
  | Pools & wellness | 50 m lap pool · Spa pool · Relaxation pool · Hot and cold baths · Steam room
  | Courts & sports | Tennis court · 2 padel courts · Outdoor pickleball court · Indoor air-conditioned badminton / pickleball court · 2 golf simulators · 800 m jogging path
  | Fitness | Gym of about 1,300 sq ft · Pilates studio · Dance / yoga studio
@@ -1498,7 +1500,7 @@ Figures were checked against these sources on 11 November 2026. Spotted somethin
 # One Chuan Grove balance units
 URL: https://the-one-chuan-grove.sg/balance-units/
 
-All 1,056 One Chuan Grove units are available: sales have not started. Booking day is planned for 27 February 2027. From that day this page tracks what is left by unit type.
+All 1,056 One Chuan Grove units are available: sales have not started. Booking day is planned for 27 February 2027, a date from a single marketing source that may change. From that day this page tracks what is left by unit type.
 
 Short answer
 1,056 of 1,056 units available. Nothing has been sold because sales have not opened. Be wary of any site showing units as 'sold' or 'selling fast' before 27 February 2027.
@@ -1593,19 +1595,21 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Parcel 1 | 170,409 sq ft; $703.60m; $1,376 psf ppr; 7 bids; tender closed 8 Jul 2025 | Confirmed | EdgeProp
  | Parcel 1 award | Awarded 17 Jul 2025 | Confirmed | The Edge Malaysia
  | Parcel 2 | 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 | Confirmed | 99.co
- | Combined GFA | 979,924 sq ft; in-principle amalgamation approval; construction from 2H 2026 | Confirmed | EdgeProp
+ | Combined GFA | 979,924 sq ft; in-principle amalgamation approval | Confirmed | EdgeProp
+ | Construction start | Expected 3Q 2026; stage of completion nil at 30 Jun 2026. No start of works announced as of 2 Dec 2026. | Confirmed | Sing Holdings 1H2026 results (SGX)
+ | Expected completion (developer) | 2030 | Confirmed | Sing Holdings 1H2026 results (SGX)
  | Blended land rate | $1,355 psf ppr (our division of total price by GFA) | Estimate | EdgeProp
  | Homes | 1,056 apartments; one 24-storey and four 27-storey blocks | Confirmed | Sing Holdings
  | Expected launch | February 2027 (Huttons, via EdgeProp) | Reported | EdgeProp
- | Preview / booking | 13 Feb / 27 Feb 2027 (developer preliminary information as reported) | Reported | Property Review SG
+ | Preview / booking | 13 Feb / 27 Feb 2027 (developer preliminary information as reported) | Reported, single source | Property Review SG
  | Unit sizes | 474 – 1,561 sq ft; shops 409 sq ft | Confirmed | Sing Holdings
  | Other uses | 7 shops, 1 childcare centre | Confirmed | Sing Holdings
- | Unit mix | 1BR 3 · 2BR 471 · 3BR 315 · 4BR 240 · 5BR 27 | Reported | Property Review SG
- | Facilities (partial) | 1,300 sq ft gym, 2 golf simulators, indoor air-conditioned badminton/pickleball court; 5BR with private lift; childcare ≈10,000 sq ft | Reported | Property Review SG
- | Layouts | 11 layouts: 2BR 48 / Premium 209 / Premium+Study 214; 3BR 210 / Premium 24 / Premium+Flexi 81; 4BR 51 / Premium 108 / Luxury 81; 5BR Luxury 27; 1BR 3 | Reported | LiveFree
+ | Unit mix | 1BR 3 · 2BR 471 · 3BR 315 · 4BR 240 · 5BR 27 | Reported, single source | Property Review SG
+ | Facilities (partial) | 1,300 sq ft gym, 2 golf simulators, indoor air-conditioned badminton/pickleball court; 5BR with private lift; childcare ≈10,000 sq ft | Reported, single source | Property Review SG
+ | Layouts | 11 layouts: 2BR 48 / Premium 209 / Premium+Study 214; 3BR 210 / Premium 24 / Premium+Flexi 81; 4BR 51 / Premium 108 / Luxury 81; 5BR Luxury 27; 1BR 3 | Reported, single source | LiveFree
  | Type codes | 18 estimated codes in PropNex OCG Insider's Guide 1.2 (as of 5 Nov 2026), subject to authority approval: 3BR 54×807, 78×840, 78×893 sq ft; 2BR Premium 646 sq ft split 54 and 155; 4BR luxury private lift 1,356 sq ft split 54 and 27. Counts still sum to 1,056. Not official floor plans. | Reported | PropNex OCG Insider's Guide 1.2
- | Facilities (full list) | 50 m lap pool, spa and relaxation pools, hot/cold baths, steam room, tennis, 2 padel, outdoor pickleball, indoor badminton/pickleball, 2 golf simulators, 1,300 sq ft gym, Pilates and yoga studios, 800 m jogging path, 2 private dining rooms, 4 gourmet pavilions | Reported | one-chuan-grove.com.sg
- | Car park | About 800 lots | Reported | LiveFree
+ | Facilities (full list) | 50 m lap pool, spa and relaxation pools, hot/cold baths, steam room, tennis, 2 padel, outdoor pickleball, indoor badminton/pickleball, 2 golf simulators, 1,300 sq ft gym, Pilates and yoga studios, 800 m jogging path, 2 private dining rooms, 4 gourmet pavilions | Reported, single source | one-chuan-grove.com.sg
+ | Car park | About 800 lots | Reported, single source | LiveFree
  | Showflat | Youngberg Terrace, near Woodleigh MRT (one marketing source) | Reported | Property Review SG
  | Basement car parks | 2 (reported from project signboard) | Reported | Third-party reports of developer information
  | Consultants | Architect P&T Consultants; builder Kimly Construction (reported from project signboard) | Reported | Third-party reports of developer information
@@ -1617,7 +1621,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Chuan Park | 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 | Confirmed | EdgeProp
  | Thomson Reserve | 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 | Confirmed | 99.co
  | Reserve List site | 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 | Confirmed | URA
- | Chuan Park resale | Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 | Reported | ShiokNest
+ | Chuan Park resale | Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 | Reported, single source | ShiokNest
  | Jack's price bands | Good value ≤ $2,860 psf; Fair $2,860–3,000; Stretch > $3,000 (3-bedroom basis; from our sellingsgproperty.com analysis, 26 Nov 2026) | Estimate | Third-party reports of developer information
  | Buying through an agent | Same developer list price; developer pays the agent's commission; buyers pay no agent fee. Not stated on the Sing Holdings project page. | Reported | Not on the developer project page
 
@@ -1674,7 +1678,7 @@ What is One Chuan Grove?One Chuan Grove is a 99-year leasehold condominium of 1,
 
 Is One Chuan Grove the same as the Chuan Grove GLS site?Yes, for the two parcels awarded in 2025. One Chuan Grove sits on Chuan Grove Parcel 1 (awarded July 2025) and Parcel 2 (awarded September 2025). It is not the separate 930-unit Chuan Grove Reserve List site URA released on 27 October 2026, which has not been sold.
 
-When does One Chuan Grove launch?The launch is expected in February 2027. Third-party reports of the developer's preliminary plan put the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
+When does One Chuan Grove launch?The launch is expected in February 2027. A single agent marketing source, relaying the developer's preliminary plan, puts the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
 
 How much will One Chuan Grove cost?No price list has been released. Analyst estimates range from about $2,600 to $2,850 psf, which would put a 474 sq ft 1-bedroom at roughly $1.23m to $1.35m and an 807 to 1,001 sq ft 3-bedroom at roughly $2.10m to $2.85m.
 
@@ -1708,7 +1712,7 @@ When will the One Chuan Grove price list be released?Price lists for Singapore n
 
 How much is the booking fee for One Chuan Grove?Under Singapore's Progressive Payment Scheme the buyer pays 5% of the price when the Option to Purchase is granted on booking day, then 15% (less the 5%) on exercising the Sale and Purchase Agreement within 8 weeks.
 
-When will One Chuan Grove be completed?Construction started in the second half of 2026. A typical build of about four years points to completion around 2030; project signboard information reported by third parties gives an expected completion date of 16 July 2030.
+When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Project signboard information reported by third parties gives an expected completion date of 16 July 2030.
 
 How much did the developer pay for the One Chuan Grove land?$703.60m for Parcel 1 at $1,376 psf ppr and $623.91m for Parcel 2 at $1,331 psf ppr, a total of $1,327.51m. Across 979,924 sq ft of GFA, that is $1,355 psf ppr.
 

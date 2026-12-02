@@ -1,7 +1,7 @@
 {
  "project": "One Chuan Grove",
  "url": "https://the-one-chuan-grove.sg/",
- "verified": "2026-11-14",
+ "verified": "2026-12-02",
  "author": {
   "name": "Jack Leow",
   "cea": "R074023I",
@@ -85,9 +85,21 @@
   },
   {
    "fact": "Combined GFA",
-   "value": "979,924 sq ft; in-principle amalgamation approval; construction from 2H 2026",
+   "value": "979,924 sq ft; in-principle amalgamation approval",
    "status": "Confirmed",
    "source": "https://www.edgeprop.sg/property-news/sing-holdings-prepares-massive-chuan-grove-project-after-record-2025-profit-north-gaia-ec"
+  },
+  {
+   "fact": "Construction start",
+   "value": "Expected 3Q 2026; stage of completion nil at 30 Jun 2026. No start of works announced as of 2 Dec 2026.",
+   "status": "Confirmed",
+   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf"
+  },
+  {
+   "fact": "Expected completion (developer)",
+   "value": "2030",
+   "status": "Confirmed",
+   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf"
   },
   {
    "fact": "Blended land rate",
@@ -111,7 +123,8 @@
    "fact": "Preview / booking",
    "value": "13 Feb / 27 Feb 2027 (developer preliminary information as reported)",
    "status": "Reported",
-   "source": "https://propertyreviewsg.com/one-chuan-grove/"
+   "source": "https://propertyreviewsg.com/one-chuan-grove/",
+   "single_source": true
   },
   {
    "fact": "Unit sizes",
@@ -129,19 +142,22 @@
    "fact": "Unit mix",
    "value": "1BR 3 · 2BR 471 · 3BR 315 · 4BR 240 · 5BR 27",
    "status": "Reported",
-   "source": "https://propertyreviewsg.com/one-chuan-grove/"
+   "source": "https://propertyreviewsg.com/one-chuan-grove/",
+   "single_source": true
   },
   {
    "fact": "Facilities (partial)",
    "value": "1,300 sq ft gym, 2 golf simulators, indoor air-conditioned badminton/pickleball court; 5BR with private lift; childcare ≈10,000 sq ft",
    "status": "Reported",
-   "source": "https://propertyreviewsg.com/one-chuan-grove/"
+   "source": "https://propertyreviewsg.com/one-chuan-grove/",
+   "single_source": true
   },
   {
    "fact": "Layouts",
    "value": "11 layouts: 2BR 48 / Premium 209 / Premium+Study 214; 3BR 210 / Premium 24 / Premium+Flexi 81; 4BR 51 / Premium 108 / Luxury 81; 5BR Luxury 27; 1BR 3",
    "status": "Reported",
-   "source": "https://livefree.sg/project/one-chuan-grove/"
+   "source": "https://livefree.sg/project/one-chuan-grove/",
+   "single_source": true
   },
   {
    "fact": "Type codes",
@@ -153,13 +169,15 @@
    "fact": "Facilities (full list)",
    "value": "50 m lap pool, spa and relaxation pools, hot/cold baths, steam room, tennis, 2 padel, outdoor pickleball, indoor badminton/pickleball, 2 golf simulators, 1,300 sq ft gym, Pilates and yoga studios, 800 m jogging path, 2 private dining rooms, 4 gourmet pavilions",
    "status": "Reported",
-   "source": "https://one-chuan-grove.com.sg/"
+   "source": "https://one-chuan-grove.com.sg/",
+   "single_source": true
   },
   {
    "fact": "Car park",
    "value": "About 800 lots",
    "status": "Reported",
-   "source": "https://livefree.sg/project/one-chuan-grove/"
+   "source": "https://livefree.sg/project/one-chuan-grove/",
+   "single_source": true
   },
   {
    "fact": "Showflat",
@@ -225,13 +243,14 @@
    "fact": "Reserve List site",
    "value": "31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026",
    "status": "Confirmed",
-   "source": "https://www.ura.gov.sg/land-sales/sites-for-application/chuan-grove-oct26/"
+   "source": "https://www.ura.gov.sg/news/media/pr26-75/"
   },
   {
    "fact": "Chuan Park resale",
    "value": "Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026",
    "status": "Reported",
-   "source": "https://shioknest.com/property/chuan-park"
+   "source": "https://shioknest.com/property/chuan-park",
+   "single_source": true
   },
   {
    "fact": "Jack's price bands",
