@@ -99,7 +99,8 @@
    "fact": "Expected completion (developer)",
    "value": "2030",
    "status": "Confirmed",
-   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf"
+   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
+   "last_verified": "2026-12-02"
   },
   {
    "fact": "Blended land rate",
@@ -117,7 +118,10 @@
    "fact": "Expected launch",
    "value": "February 2027 (Huttons, via EdgeProp)",
    "status": "Reported",
-   "source": "https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential"
+   "source": "https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential",
+   "developer_statement": "Launch targeted for 1Q2027, subject to regulatory approvals (Sing Holdings 1H2026 results, SGX, 12 Aug 2026)",
+   "developer_source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
+   "last_verified": "2026-12-02"
   },
   {
    "fact": "Preview / booking",
@@ -199,9 +203,10 @@
   },
   {
    "fact": "Expected completion",
-   "value": "16 Jul 2030 (reported from project signboard)",
-   "status": "Reported",
-   "source": null
+   "value": "2030 (developer's expected completion; no official TOP date published). The '16 Jul 2030' signboard date was removed: no official or second reputable source.",
+   "status": "Confirmed",
+   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
+   "last_verified": "2026-12-02"
   },
   {
    "fact": "Nearest MRT",
@@ -229,15 +234,20 @@
   },
   {
    "fact": "Chuan Park",
-   "value": "916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026",
+   "value": "916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026; URA developer sales data, Oct 2026: 910 of 916 sold, 6 unsold (not 'sold out by 5 Nov 2026')",
    "status": "Confirmed",
-   "source": "https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential"
+   "source": "https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential",
+   "source_ura": "https://property.co/sg/new-launches/chuan-park",
+   "source_ura_crosscheck": "https://www.openproperty.sg/launch/chuan-park",
+   "last_verified": "2026-12-02"
   },
   {
    "fact": "Thomson Reserve",
-   "value": "1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026",
+   "value": "1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026; more than 3,300 cheques collected (EdgeProp, 31 Oct 2026; earlier pre-launch count was about 3,200)",
    "status": "Confirmed",
-   "source": "https://www.99.co/singapore/insider/thomson-reserve-launch-sales/"
+   "source": "https://www.99.co/singapore/insider/thomson-reserve-launch-sales/",
+   "source_cheques": "https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf",
+   "last_verified": "2026-12-02"
   },
   {
    "fact": "Reserve List site",

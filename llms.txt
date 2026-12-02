@@ -32,13 +32,13 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Showflat: Youngberg Terrace, near Woodleigh MRT (one marketing source). PropNex OCG Insider's Guide 1.2 (5 Nov 2026) says the showflat is not on the actual site and only dates the preview as February 2027; it does not name the street or 13 and 27 February. [Reported]
 - Basement car parks: 2 (reported from project signboard) [Reported]
 - Consultants: Architect P&T Consultants; builder Kimly Construction (reported from project signboard) [Reported]
-- Expected completion: 16 Jul 2030 (reported from project signboard) [Reported]
+- Expected completion: 2030 (developer's expected completion; no official TOP date published) [Confirmed] (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026)
 - Nearest MRT: Lorong Chuan CC14, within about 400 m [Confirmed]
 - Circle Line loop: CCL6 opened 12 Jul 2026 [Confirmed]
 - Schools within 1 km: St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) [Reported]
 - Analyst price range: ≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850 [Estimate]
-- Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]
-- Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]
+- Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]; 910 of 916 sold, 6 unsold (Source: URA developer sales data, Oct 2026, https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026)
+- Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]; more than 3,300 cheques (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026)
 - Reserve List site: 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 [Confirmed]
 - Third site status: 1H2027 Confirmed List; 3.16 ha; GPR 2.5; ≈ 930 homes; estimated tender launch Mar 2027 (announced 2 Dec 2026) [Confirmed]
 - Chuan Park resale: Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 [Reported, single source]
@@ -71,7 +71,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - [One Chuan Grove vs Chuan Park: Price, Size, MRT & Completion](https://the-one-chuan-grove.sg/vs-chuan-park/): One Chuan Grove vs Chuan Park side by side: 1,056 vs 916 homes, expected $2,600–2,850 psf vs $2,594 psf achieved, MRT distance, lease start, completion and who each suits.
 - [Chuan Grove GLS Sites: One Chuan Grove & the March 2027 Tender](https://the-one-chuan-grove.sg/chuan-grove-gls/): Chuan Grove explained: the two 2025 GLS parcels that became One Chuan Grove ($1.33b, 1,056 homes) and the third Chuan Grove site (≈930 homes), due for URA tender in March 2027.
 - [One Chuan Grove Affordability & Stamp Duty Calculator](https://the-one-chuan-grove.sg/calculators/): Which One Chuan Grove units can you afford? Check your budget under TDSR and LTV rules, then estimate any unit's price, stamp duty and progressive payments.
-- [One Chuan Grove Showflat: Location, Preview Dates & Appointment](https://the-one-chuan-grove.sg/showflat/): One Chuan Grove showflat: preview planned from 13 Feb 2027, reported at Youngberg Terrace near Woodleigh MRT. How appointments, cheques, the ballot and booking day work, and what to bring.
+- [One Chuan Grove Showflat: Location, Preview Dates & Appointment](https://the-one-chuan-grove.sg/showflat/): One Chuan Grove showflat: preview reported from 13 Feb 2027, reported at Youngberg Terrace near Woodleigh MRT. How appointments, cheques, the ballot and booking day work, and what to bring.
 - [One Chuan Grove E-Brochure & Floor Plan PDF](https://the-one-chuan-grove.sg/e-brochure/): One Chuan Grove e-brochure and floor plan PDF: expected at the 13 Feb 2027 preview. What it will contain, what is already confirmed, and how to get it the day it is released.
 - [One Chuan Grove Site Plan: 5 Blocks, Shops & Childcare Centre](https://the-one-chuan-grove.sg/site-plan/): One Chuan Grove site plan and facilities: 326,640 sq ft site, one 24-storey and four 27-storey blocks, 7 shops, childcare centre, gym, golf simulators and an indoor badminton/pickleball court.
 - [One Chuan Grove vs Thomson Reserve: Price & Unit Mix Compared](https://the-one-chuan-grove.sg/vs-thomson-reserve/): Missed Thomson Reserve? Compare it with One Chuan Grove: 1,268 vs 1,056 homes, ≈$2,900 psf vs an expected $2,600–2,850, and 41% vs 53% family-sized units. Sourced side-by-side.
