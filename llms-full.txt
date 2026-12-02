@@ -1857,4 +1857,5 @@ By ticking the consent box you agree that we may contact you even if your number
 We keep your details for up to 24 months after the project launch, or until you ask us to delete them. Reply to any message from us, or use the enquiry form, to withdraw consent or request deletion.
 
 ## Analytics
-We may use privacy-friendly, cookie-less analytics to count page views. No advertising trackers are used.
+We use Google Analytics 4, loaded through Google Tag Manager a few seconds after the page opens, to count visits and see which pages lead to enquiries. It sets first-party cookies (such as _ga) so that a returning visit is not counted as a new visitor. We do not run advertising or remarketing tags.
+Google processes this data as described in how Google uses information from sites that use its services. You can block it in your browser settings or with Google's Analytics opt-out add-on; the site works the same without it.
