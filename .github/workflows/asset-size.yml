@@ -1,0 +1,77 @@
+name: Asset size
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  served-assets:
+    name: PDFs and images under 500KB
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Reject oversized served PDFs and images
+        run: |
+          set -euo pipefail
+
+          # Strictly larger than 500KB (500 * 1024 bytes) fails.
+          # Netlify publishes the repo root (netlify.toml publish = ".").
+          # Skip .git (not deployed) and ops/ (internal notes, forced 404, not served).
+          limit=$((500 * 1024))
+          failed=0
+          count=0
+          largest_size=0
+          largest_path="(none)"
+
+          echo "Limit: 500KB (${limit} bytes). Scanning served PDFs and images."
+
+          while IFS= read -r -d '' file; do
+            size=$(stat -c '%s' "$file")
+            count=$((count + 1))
+            printf '%8d  %s\n' "$size" "$file"
+            if (( size > largest_size )); then
+              largest_size=$size
+              largest_path=$file
+            fi
+            if (( size > limit )); then
+              kb=$(awk -v s="$size" 'BEGIN { printf "%.1f", s/1024 }')
+              echo "::error file=${file}::${file} is ${kb}KB (${size} bytes), over the 500KB limit for served PDFs and images"
+              failed=1
+            fi
+          done < <(find . \
+            -path './.git' -prune -o \
+            -path './ops' -prune -o \
+            -type f \( \
+              -iname '*.pdf' -o \
+              -iname '*.jpg' -o \
+              -iname '*.jpeg' -o \
+              -iname '*.png' -o \
+              -iname '*.webp' -o \
+              -iname '*.avif' -o \
+              -iname '*.gif' \
+            \) -print0)
+
+          if (( count == 0 )); then
+            echo "No served PDFs or images found."
+            summary="No served PDFs or images found."
+          else
+            largest_kb=$(awk -v s="$largest_size" 'BEGIN { printf "%.1f", s/1024 }')
+            echo "Checked ${count} served PDF/image file(s). Largest: ${largest_path} (${largest_kb}KB, ${largest_size} bytes)."
+            summary="Checked ${count} served PDF/image file(s). Largest: \`${largest_path}\` (${largest_kb} KB)."
+          fi
+
+          if [[ -n "${GITHUB_STEP_SUMMARY:-}" ]]; then
+            printf '%s\n' "$summary" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if (( failed != 0 )); then
+            echo "Oversized floor plans, photos or PDFs must be compressed before they are hosted."
+            exit 1
+          fi
