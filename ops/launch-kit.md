@@ -74,7 +74,7 @@ Then in the same page:
 | `/review/` | Verdict line against the price bands. |
 | `facts.json`, `llms.txt`, `llms-full.txt` | Same figures, same wording, same date. |
 | `data-sources.md` | New rows plus a change-log line. |
-| JSON-LD | `ApartmentComplex` description/offers only if visible on the page; `Event` for preview/booking once Confirmed (backlog item 3); `dateModified` on every changed page. |
+| JSON-LD | `ApartmentComplex` description/offers only if visible on the page; `Event` for preview/booking once Confirmed (backlog item 3); `RealEstateListing` on `/price/` once the developer price list is out (price range from the list, `datePosted`, `offers` only for figures visible on the page; 3 Dec 2026 audit); `dateModified` on every changed page. |
 | `sitemap.xml` | `lastmod` for the changed pages only. |
 | `indexnow-urls.json` | Changed URLs; ping IndexNow after the deploy is live. |
 

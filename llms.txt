@@ -1,6 +1,6 @@
 # One Chuan Grove Guide
 
-> Independent, sourced guide to One Chuan Grove, a 99-year leasehold condominium of about 1,056 homes at Chuan Grove, off Lorong Chuan, District 19, Singapore. Developer: Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%). Expected launch February 2027. No price list released as of 14 November 2026. Written by Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
+> Independent, sourced guide to One Chuan Grove, a 99-year leasehold condominium of about 1,056 homes at Chuan Grove, off Lorong Chuan, District 19, Singapore. Developer: Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%). Expected launch February 2027. No price list released as of 3 December 2026. Written by Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
 Also known as: Chuan Grove Residences, Chuan Grove condo, Chuan Grove GLS, Chuan Lane, Lorong Chuan new launch and Lorong Chuan condo. One Chuan Grove is the official name. It is built on Chuan Grove GLS Parcels 1 and 2; the third Chuan Grove site (≈930 homes; on URA's 1H2027 Confirmed List since 2 Dec 2026, tender expected Mar 2027) is separate.
 
@@ -16,7 +16,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Parcel 2: 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 [Confirmed]
 - Combined GFA: 979,924 sq ft; in-principle amalgamation approval [Confirmed]
 - Construction start: expected 3Q 2026 (Sing Holdings 1H2026 results, 12 Aug 2026); stage of completion nil at 30 Jun 2026; no start of works announced as of 2 Dec 2026 [Confirmed]
-- Expected completion (developer): 2030 (Sing Holdings 1H2026 results, 12 Aug 2026) [Confirmed]
+- Expected completion (developer): 2030, developer's estimate (Sing Holdings 1H2026 results, 12 Aug 2026) [Estimate]
 - Blended land rate: $1,355 psf ppr (our division of total price by GFA) [Estimate]
 - Homes: 1,056 apartments; one 24-storey and four 27-storey blocks [Confirmed]
 - Expected launch: February 2027 (Huttons, via EdgeProp) [Reported]
@@ -86,4 +86,4 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - [About This One Chuan Grove Guide: Author & Editorial Standards](https://the-one-chuan-grove.sg/about/): Who writes the independent One Chuan Grove Guide: Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd. How facts are sourced, labelled and corrected.
 - [Privacy Policy | One Chuan Grove Guide](https://the-one-chuan-grove.sg/privacy/): How the One Chuan Grove Guide collects, uses and protects personal data under Singapore's PDPA.
 
-Last verified: 2026-11-14
+Last verified: 2026-12-03

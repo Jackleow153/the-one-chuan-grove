@@ -1,7 +1,7 @@
 {
  "project": "One Chuan Grove",
  "url": "https://the-one-chuan-grove.sg/",
- "verified": "2026-12-02",
+ "verified": "2026-12-03",
  "author": {
   "name": "Jack Leow",
   "cea": "R074023I",
@@ -97,8 +97,8 @@
   },
   {
    "fact": "Expected completion (developer)",
-   "value": "2030",
-   "status": "Confirmed",
+   "value": "2030 (developer's estimate; may change)",
+   "status": "Estimate",
    "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf"
   },
   {

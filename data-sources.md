@@ -14,7 +14,7 @@ When a figure changes: update the site, `facts.json`, `llms.txt` and this file, 
 | Parcel 2 | 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 | Confirmed | https://www.99.co/singapore/insider/sing-holdings-sunway-second-chuan-grove-gls/ |
 | Combined GFA | 979,924 sq ft; in-principle amalgamation approval | Confirmed | https://www.edgeprop.sg/property-news/sing-holdings-prepares-massive-chuan-grove-project-after-record-2025-profit-north-gaia-ec |
 | Construction start | Expected 3Q 2026; stage of completion nil at 30 Jun 2026. No start of works announced as of 2 Dec 2026. | Confirmed | https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf |
-| Expected completion (developer) | 2030 | Confirmed | https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf |
+| Expected completion (developer) | 2030 (developer's estimate; may change) | Estimate | https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf |
 | Blended land rate | $1,355 psf ppr (our division of total price by GFA) | Estimate | https://www.edgeprop.sg/property-news/sing-holdings-prepares-massive-chuan-grove-project-after-record-2025-profit-north-gaia-ec |
 | Homes | 1,056 apartments; one 24-storey and four 27-storey blocks | Confirmed | https://singholdings.com/projects/one-chuan-grove/ |
 | Expected launch | February 2027 (Huttons, via EdgeProp) | Reported | https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential |
