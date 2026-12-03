@@ -17,6 +17,7 @@ that it targets an intent not listed here and has unique substance; otherwise st
 | vs chuan park | `/vs-chuan-park/` | |
 | vs thomson reserve | `/vs-thomson-reserve/` | |
 | vs other D19 launches | (none yet) | Backlog: only with real comparison data |
+| new launch condo, new launch condos singapore 2027 (generic) | Out of scope | Jack, 3 Dec 2026: Goal 1 is One Chuan Grove and its price / launch-date / floor-plan / showflat queries. No generic hub on this domain; a real hub belongs on sellingsgproperty.com, linking here as the featured project. |
 | schools within 1km | `/schools/` | |
 | MRT distance, location | `/location/` | |
 | developer, Sing Holdings, Sunway | `/developer/` | |
