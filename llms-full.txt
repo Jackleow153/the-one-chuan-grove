@@ -33,13 +33,12 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Showflat: Youngberg Terrace, near Woodleigh MRT (one marketing source). PropNex OCG Insider's Guide 1.2 (5 Nov 2026) says the showflat is not on the actual site and only dates the preview as February 2027; it does not name the street or 13 and 27 February. [Reported]
 - Basement car parks: 2 (reported from project signboard) [Reported]
 - Consultants: Architect P&T Consultants; builder Kimly Construction (reported from project signboard) [Reported]
-- Expected completion: 16 Jul 2030 (reported from project signboard) [Reported]
-- Nearest MRT: Lorong Chuan CC14, within about 400 m [Confirmed]
+- Nearest MRT: Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes) [Estimate] (Source: Sing Holdings AGM slides, 23 Apr 2026)
 - Circle Line loop: CCL6 opened 12 Jul 2026 [Confirmed]
 - Schools within 1 km: St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) [Reported]
 - Analyst price range: ≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850 [Estimate]
-- Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]
-- Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]
+- Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]; 910 of 916 sold, 6 unsold (Source: URA developer sales data, Oct 2026, https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026)
+- Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]; more than 3,300 cheques (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026)
 - Reserve List site: 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 [Confirmed]
 - Third site status: 1H2027 Confirmed List; 3.16 ha; GPR 2.5; ≈ 930 homes; estimated tender launch Mar 2027 (announced 2 Dec 2026) [Confirmed]
 - Chuan Park resale: Caveats centred around $2,650–2,700 psf, 12 months to Aug 2026 [Reported, single source]
@@ -56,23 +55,23 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 ## Common errors elsewhere
 - The nearest MRT is Lorong Chuan (CC14) on the Circle Line, not a Cross Island Line station.
 - The developer is a Sing Holdings–Sunway joint venture, not Sing Holdings alone.
-- Some marketing guides say a 3-minute walk to Lorong Chuan MRT. The figure used here is about 400 m. Botanic Gardens (CC19) is four Circle Line stops from Lorong Chuan (CC14): Bishan, Marymount, Caldecott, then Botanic Gardens. CC18 is not open, so 19 minus 14 is not the stop count. Kovan and Ang Mo Kio are 2 stops, Caldecott 3, MacPherson 4, Newton 5.
+- Some marketing guides say a 3-minute walk to Lorong Chuan MRT. The figure used here is Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). Botanic Gardens (CC19) is four Circle Line stops from Lorong Chuan (CC14): Bishan, Marymount, Caldecott, then Botanic Gardens. CC18 is not open, so 19 minus 14 is not the stop count. Kovan and Ang Mo Kio are 2 stops, Caldecott 3, MacPherson 4, Newton 5.
 - February 2027 is an expected launch window from Huttons, via EdgeProp and 99.co. The Sing Holdings project page does not state the month, so it is Reported. Sing Holdings' 1H2026 results (SGX, 12 Aug 2026) say the sales launch is on track for the first quarter of 2027, subject to regulatory approvals [Confirmed]; February falls within that quarter. The 13 and 27 February dates are also Reported.
 - The Australian International School is at 1 Lorong Chuan. Nanyang Junior College is at 128 Serangoon Avenue 3. Neither is a measured walk from the site.
 - One Chuan Grove uses Chuan Grove Parcels 1 and 2. The third Chuan Grove site (≈930 homes; on URA's 1H2027 Confirmed List since 2 Dec 2026, tender expected Mar 2027) is separate.
 
 ## Pages
-- [One Chuan Grove: Price List, Floor Plans & Showflat (Dec 2026)](https://the-one-chuan-grove.sg/): One Chuan Grove, Lorong Chuan (D19): 1,056 homes by Sing Holdings & Sunway, ≈400 m to the MRT, preview Feb 2027. Get the developer price list first. Same price as buying direct, no agent fee.
+- [One Chuan Grove: Price List, Floor Plans & Showflat (Dec 2026)](https://the-one-chuan-grove.sg/): One Chuan Grove, Lorong Chuan (D19): 1,056 homes by Sing Holdings & Sunway. Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). Preview Feb 2027. No official price list has been released yet. Buyers can register to receive it when it is released.
 - [One Chuan Grove Launch Date: Preview, Booking Day & Timeline](https://the-one-chuan-grove.sg/launch-date/): One Chuan Grove launch: expected February 2027, preview reported for 13 Feb and booking day 27 Feb 2027. Full timeline from the 2025 land tenders to TOP around 2030.
 - [One Chuan Grove Price: Expected PSF, Land Cost & Estimates](https://the-one-chuan-grove.sg/price/): One Chuan Grove price analysis: land at $1,355 psf ppr, analyst range $2,600–$2,850 psf, estimated prices from $1.23m for a 1-bedroom. Compared with Chuan Park, The Orie and Thomson Reserve.
 - [One Chuan Grove Floor Plans & Unit Mix (474–1,561 sq ft)](https://the-one-chuan-grove.sg/floor-plans/): One Chuan Grove floor plans and unit mix: 1,056 homes, 471 two-bed, 315 three-bed, 240 four-bed, 27 five-bed, 474 to 1,561 sq ft. Who each type suits and what to check when official plans release.
-- [One Chuan Grove Location: Lorong Chuan MRT, Schools & Amenities](https://the-one-chuan-grove.sg/location/): Where One Chuan Grove is: Chuan Grove off Lorong Chuan, D19. ≈400 m to Lorong Chuan MRT (CC14), one stop to Serangoon and Bishan, beside the CTE, near NTP+, NEX and top primary schools.
+- [One Chuan Grove Location: Lorong Chuan MRT, Schools & Amenities](https://the-one-chuan-grove.sg/location/): Where One Chuan Grove is: Chuan Grove off Lorong Chuan, D19. Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). One stop to Serangoon and Bishan, beside the CTE, near NTP+, NEX and top primary schools.
 - [One Chuan Grove Developer: Sing Holdings & Sunway Joint Venture](https://the-one-chuan-grove.sg/developer/): One Chuan Grove is developed by Chuan Grove Pte Ltd: Sing Holdings Residential 65%, Sunway Developments 35%. Track records, land bids and what the partnership means for buyers.
 - [One Chuan Grove Review: Pros, Cons, Risks & Who Should Buy (2026)](https://the-one-chuan-grove.sg/review/): Independent One Chuan Grove review by a CEA-registered agent: verdict, pros and cons, eight risks, who it suits and who should pass. Evidence-first, every figure sourced.
 - [One Chuan Grove vs Chuan Park: Price, Size, MRT & Completion](https://the-one-chuan-grove.sg/vs-chuan-park/): One Chuan Grove vs Chuan Park side by side: 1,056 vs 916 homes, expected $2,600–2,850 psf vs $2,594 psf achieved, MRT distance, lease start, completion and who each suits.
 - [Chuan Grove GLS Sites: One Chuan Grove & the March 2027 Tender](https://the-one-chuan-grove.sg/chuan-grove-gls/): Chuan Grove explained: the two 2025 GLS parcels that became One Chuan Grove ($1.33b, 1,056 homes) and the third Chuan Grove site (≈930 homes), due for URA tender in March 2027.
 - [One Chuan Grove Affordability & Stamp Duty Calculator](https://the-one-chuan-grove.sg/calculators/): Which One Chuan Grove units can you afford? Check your budget under TDSR and LTV rules, then estimate any unit's price, stamp duty and progressive payments.
-- [One Chuan Grove Showflat: Location, Preview Dates & Appointment](https://the-one-chuan-grove.sg/showflat/): One Chuan Grove showflat: preview planned from 13 Feb 2027, reported at Youngberg Terrace near Woodleigh MRT. How appointments, cheques, the ballot and booking day work, and what to bring.
+- [One Chuan Grove Showflat: Location, Preview Dates & Appointment](https://the-one-chuan-grove.sg/showflat/): One Chuan Grove showflat: preview reported from 13 Feb 2027, reported at Youngberg Terrace near Woodleigh MRT. How appointments, cheques, the ballot and booking day work, and what to bring.
 - [One Chuan Grove E-Brochure & Floor Plan PDF](https://the-one-chuan-grove.sg/e-brochure/): One Chuan Grove e-brochure and floor plan PDF: expected at the 13 Feb 2027 preview. What it will contain, what is already confirmed, and how to get it the day it is released.
 - [One Chuan Grove Site Plan: 5 Blocks, Shops & Childcare Centre](https://the-one-chuan-grove.sg/site-plan/): One Chuan Grove site plan and facilities: 326,640 sq ft site, one 24-storey and four 27-storey blocks, 7 shops, childcare centre, gym, golf simulators and an indoor badminton/pickleball court.
 - [One Chuan Grove vs Thomson Reserve: Price & Unit Mix Compared](https://the-one-chuan-grove.sg/vs-thomson-reserve/): Missed Thomson Reserve? Compare it with One Chuan Grove: 1,268 vs 1,056 homes, ≈$2,900 psf vs an expected $2,600–2,850, and 41% vs 53% family-sized units. Sourced side-by-side.
@@ -96,23 +95,23 @@ URL: https://the-one-chuan-grove.sg/
 
 
 
-Preview planned for 13 February 2027
+Preview reported for 13 Feb 2027 · not confirmed by the developer
 
 New launch · Chuan Grove, Lorong Chuan · District 19
 
 One Chuan Grove
 See the developer's prices first. Know which units are worth it before booking day.
 
-A 99-year leasehold condominium of 1,056 homes at Chuan Grove, off Lorong Chuan, by a Sing Holdings–Sunway joint venture. About 400 m to Lorong Chuan MRT. Launch planned for February 2027.
+A 99-year leasehold condominium of 1,056 homes at Chuan Grove, off Lorong Chuan, by a Sing Holdings–Sunway joint venture. Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). Huttons told EdgeProp a February 2027 launch is planned (Source: EdgeProp, 27 Oct 2026 (Huttons), https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential · Last Verified: 02 Dec 2026); Sing Holdings targets a launch in 1Q2027, subject to regulatory approvals (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026).
 
-Get the developer price listWhatsApp Jack
+Get the Official Price List & Balance Unit Chart when releasedWhatsApp Jack
 
 Same price as buying direct · Buyers pay no agent fee · CEA-verified agent
 
 Illustration only. Not the developer's design.
 
 1,056homes, 5 blocks up to 27 storeys
-≈400 mto Lorong Chuan MRT (CC14)
+≈250 m (est.) to Lorong Chuan MRT (CC14). Sing Holdings, Apr 2026
 $1,355blended land rate, psf ppr
 Feb 2027expected launch window
 
@@ -122,7 +121,7 @@ Jack's verdict so far
 
 A strong own-stay address whose value case depends entirely on the price list.
 
-The location is proven. Chuan Park next door is sold out (all 916 homes by 5 Nov 2026), the Circle Line loop is now complete, and the Serangoon–Bishan school catchment is among the most sought-after in the north-east.
+The location is proven. Chuan Park next door had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026), the Circle Line loop is now complete, and the Serangoon–Bishan school catchment is among the most sought-after in the north-east.
 
 What is not proven is the price. At the analyst range of $2,600 to $2,850 psf, One Chuan Grove would sit at or above Chuan Park, with a third Chuan Grove site of about 930 homes due for tender nearby in March 2027. Shortlist it for family own-stay. Wait for the price list before treating it as an investment.
 
@@ -135,11 +134,11 @@ Missed Thomson Reserve?
 
 Thomson Reserve sold 1,143 of 1,268 homes on its 30–31 October launch. Every 3- and 4-bedroom went. One Chuan Grove has 315 three-bedrooms and 240 four-bedrooms, a larger share of family units than Thomson Reserve had.
 
-Compare the twoGet the developer price list
+Compare the twoGet the Official Price List & Balance Unit Chart when released
 
 90.1%Thomson Reserve sold at launch Confirmed
 
-≈3,200cheques for 1,268 homes Confirmed
+>3,300cheques for 1,268 homes (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026) Confirmed
 
 52.6%One Chuan Grove 3- and 4-bed share Reported
 
@@ -159,7 +158,7 @@ A booking-day planA ranked list of 5–6 units that fit your budget, your loan i
 
 One person, preview to keysThe same licensed agent from the first viewing through the S&P, progressive payments and handover.
 
-Get the developer price listVerify Jack on the CEA register
+Get the Official Price List & Balance Unit Chart when releasedVerify Jack on the CEA register
 
 Budget check
 
@@ -191,13 +190,13 @@ Price check
 
 Set before the price list is out, so the verdict can't bend to fit the prices. Jack will publish where the launch lands on the day.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% (Estimate only, not a forecast) after stamp duty and selling costs by 2031 (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% (Estimate only, not a forecast) after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% (Estimate only, not a forecast) by 2031 in the base case, and about +10% (Estimate only, not a forecast) in the bear case (Estimate).
 
-Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park sold out by 5 Nov 2026 (average $2,594 psf at 99% sold, Oct 2026) [Confirmed]. Bands are Jack's estimates [Estimate].
+Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
 See the buy, wait or skip rules
 
@@ -244,7 +243,7 @@ MTWTFSS
 
 13 Feb · Preview opens27 Feb · Booking day
 
-## About 400 metres to the Circle Line
+## Estimated walk to the Circle Line
 
 Lorong Chuan (CC14), one stop to the Serangoon and Bishan interchanges
 
@@ -254,11 +253,11 @@ St. Gabriel's, CHIJ Our Lady of Good Counsel and two more primary schools report
 
 Explore the location
 
-Your commuteConfirmed
+Your commuteEstimate
 
 OCGOne Chuan GroveChuan Grove, D19
 
-CC14Lorong ChuanWalk ≈ 400 m
+CC14Lorong Chuan≈250 m (est.)
 
 CC13Serangoon · NEX1 stop · North East Line
 
@@ -289,7 +288,7 @@ What's new
 
 ## Latest updates
 
-14 Nov 2026 Agency guide names 18 unit type codes. Reported. PropNex OCG Insider's Guide 1.2 (information as of 5 November 2026) splits the mix into 18 estimated type codes, including 3-bedroom sizes of 807, 840 and 893 sq ft. No price list, floor plans or site plan. Showflat not on the actual site; preview dated only as February 2027. The 3-minute walk claim is not used; distance stays about 400 m.
+14 Nov 2026 Agency guide names 18 unit type codes. Reported. PropNex OCG Insider's Guide 1.2 (information as of 5 November 2026) splits the mix into 18 estimated type codes, including 3-bedroom sizes of 807, 840 and 893 sq ft. No price list, floor plans or site plan. Showflat not on the actual site; preview dated only as February 2027. The walk used here is Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes).
 11 Nov 2026Full facilities list and 11-layout unit mix added ReportedReported facilities include a 50 m lap pool, tennis, two padel courts and two golf simulators. The unit mix breaks into 11 layouts, from 3 one-bedrooms to 27 five-bedroom units with private lifts. Details
 
 8 Nov 2026Developer confirms block heights and unit sizes ConfirmedSing Holdings' project page lists one 24-storey and four 27-storey blocks, 1,056 homes from 474 to 1,561 sq ft, 7 shops and a childcare centre. Details
@@ -316,9 +315,9 @@ About the project
 
 One Chuan Grove is a 99-year leasehold condominium of 1,056 homes at Chuan Grove, off Lorong Chuan in District 19, Singapore. It is being developed by Chuan Grove Pte Ltd, a joint venture of Sing Holdings (65%) and Sunway (35%), on two adjacent Government Land Sales parcels bought in 2025 for $1.33 billion and combined into one 326,640 sq ft site.
 
-The Chuan Grove condo has five blocks, one of 24 storeys and four of 27, with 1- to 5-bedroom homes from 474 to 1,561 sq ft, 7 shops and a childcare centre. It is about 400 m from Lorong Chuan MRT on the Circle Line, one stop from the Serangoon and Bishan interchanges. Before it was named in September 2026 it was known as the Chuan Grove GLS site or Chuan Grove Residences.
+The Chuan Grove condo has five blocks, one of 24 storeys and four of 27, with 1- to 5-bedroom homes from 474 to 1,561 sq ft, 7 shops and a childcare centre. The nearest station is Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), one stop from the Serangoon and Bishan interchanges. Before it was named in September 2026 it was known as the Chuan Grove GLS site or Chuan Grove Residences.
 
-The showflat preview is planned for 13 February 2027 and booking day for 27 February 2027. No price list has been released; analysts expect an average of $2,600 to $2,850 psf. Completion is expected around 2030.
+The showflat preview is reported for 13 February 2027 (not confirmed by the developer) and booking day for 27 February 2027. No price list has been released; analysts expect an average of $2,600 to $2,850 psf. Completion is expected around 2030.
 
 Facilities   Schools   Balance units
 
@@ -337,7 +336,7 @@ Every row is traced to its source on the fact ledger.
  | Unit sizes | 474 to 1,561 sq ft, 1 to 5 bedrooms Confirmed
  | Unit mix | 3 one-bed, 471 two-bed, 315 three-bed, 240 four-bed, 27 five-bed Reported
  | Other uses | 7 shops of 409 sq ft, 1 childcare centre Confirmed
- | Nearest MRT | Lorong Chuan CC14, about 400 m Confirmed
+ | Nearest MRT | Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes) Estimate
  | Expected launch | February 2027 Reported; developer guides a sales launch in 1Q 2027, subject to approvals Confirmed
  | Completion | 2030, developer's estimate Estimate
  | Price | Not released; analyst range $2,600 – $2,850 psf Estimate
@@ -380,7 +379,7 @@ What is the expected price of One Chuan Grove?No price list has been released as
 
 Who is the developer of One Chuan Grove?Chuan Grove Pte Ltd, a joint venture owned 65% by Sing Holdings Residential and 35% by Sunway Developments, according to the companies' stock exchange filings.
 
-Which MRT station is nearest to One Chuan Grove?Lorong Chuan MRT (CC14) on the Circle Line, within about 400 m. Serangoon (CC13/NE12) and Bishan (CC15/NS17) interchanges are one stop away in either direction.
+Which MRT station is nearest to One Chuan Grove?Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). Serangoon (CC13/NE12) and Bishan (CC15/NS17) interchanges are one stop away in either direction.
 
 Talk to JackQuestions about stacks, financing or timing? Call +65 8062 1538 or leave your details.
 Fact ledger & sourcesEvery figure on this site, where it comes from, and how firm it is.
@@ -394,13 +393,14 @@ EdgeProp: Sing Holdings prepares for Chuan Grove project after record 2025 profi
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
 LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
-EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026)
+EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026; pre-launch count)
+EdgeProp: Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf (31 Oct 2026; more than 3,300 cheques)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 Before the preview on 13 February 2027
 
-## Get the developer price list first
+## Get the official price list when it is released
 
 The developer's price list, floor plans and a first-weekend preview slot, sent the day each is released. Same price as buying direct: the developer pays the agent's fee, not you.
 
@@ -417,7 +417,7 @@ Mobile
 Send meDeveloper price list + floor plansFirst-weekend preview slot (13–14 Feb)Jack's best-value units for my budgetJust updates
 
  I agree to be contacted by Jack Leow about One Chuan Grove, including if I'm on the DNC Registry. Privacy
-Send me the price list
+Get the Official Price List & Balance Unit Chart when released
 
 Takes 10 seconds. Same price as buying direct; buyers pay no agent fee. Registering does not reserve a unit.
 
@@ -452,13 +452,13 @@ Sep 2026Name and preliminary unit mix releasedReported
 
 27 Feb 2027Booking dayBuyers are called in ballot order to choose units and pay the 5% option fee. Reported
 
-≈2030Completion (TOP)Signboard date reported as 16 July 2030. Reported
+2030Expected completionThe developer's expected completion year (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026). No official TOP date has been published. Estimate
 
 ## How a Singapore new launch weekend actually runs
 
 The preview is for viewing the showflat and the price list. You cannot buy during the preview. If you want to book, you submit an expression of interest with a cheque, usually during the preview week. On booking day, buyers are called in the order their ballot numbers came out, and each picks from whatever units are left.
 
-At Thomson Reserve in October 2026, around 3,200 cheques were collected for 1,268 homes. If One Chuan Grove draws similar interest, a late ballot number can leave you with only the stacks nobody else wanted. That is why it pays to rank five or six specific units, not just a unit type, before booking day.
+At Thomson Reserve in October 2026, more than 3,300 cheques were collected for 1,268 homes (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026). If One Chuan Grove draws similar interest, a late ballot number can leave you with only the stacks nobody else wanted. That is why it pays to rank five or six specific units, not just a unit type, before booking day.
 
 ## What to prepare before 13 February 2027
 
@@ -477,7 +477,7 @@ When will the One Chuan Grove price list be released?Price lists for Singapore n
 
 How much is the booking fee for One Chuan Grove?Under Singapore's Progressive Payment Scheme the buyer pays 5% of the price when the Option to Purchase is granted on booking day, then 15% (less the 5%) on exercising the Sale and Purchase Agreement within 8 weeks.
 
-When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Project signboard information reported by third parties gives an expected completion date of 16 July 2030.
+When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Sing Holdings expects completion in 2030 (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026). No official TOP date has been published.
 
 ## Sources
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
@@ -486,7 +486,7 @@ The Edge Malaysia: Sunway and Sing Holdings secure Chuan Grove site (17 Jul 2025
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
 EdgeProp: Sing Holdings prepares for Chuan Grove project after record 2025 profit (Feb 2026)
 LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # What is the expected price of One Chuan Grove?
@@ -503,13 +503,13 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
 
 Where the launch average lands decides the verdict. These bands are fixed now, before any prices are out.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% (Estimate only, not a forecast) after stamp duty and selling costs by 2031 (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% (Estimate only, not a forecast) after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% (Estimate only, not a forecast) by 2031 in the base case, and about +10% (Estimate only, not a forecast) in the bear case (Estimate).
 
-Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park sold out by 5 Nov 2026 (average $2,594 psf at 99% sold, Oct 2026) [Confirmed]. Bands are Jack's estimates [Estimate].
+Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
 ## What the land cost tells us
 
@@ -567,7 +567,7 @@ Try any size and psf in the price and stamp duty calculator.
 
 ## Quantum matters more than psf
 
-Buyers borrow and pay in total dollars. Thomson Reserve's 3-bedrooms were 947 to 1,152 sq ft and started at $2.503m. If One Chuan Grove's 3-bedrooms really are 807 to 1,001 sq ft, a $2,700 psf price would put the smallest at about $2.18m, lower in total than Thomson Reserve's cheapest 3-bedroom despite a similar psf. Smaller layouts can make a higher psf look affordable. Compare usable space, not just the headline rate.
+Buyers borrow and pay in total dollars. Thomson Reserve's 3-bedrooms were 947 to 1,152 sq ft and started at $2.503m. If One Chuan Grove's 3-bedrooms really are 807 to 1,001 sq ft, a $2,700 psf price would put the smallest at about $2.18m, lower in total than Thomson Reserve's lowest-priced 3-bedroom despite a similar psf. Smaller layouts can make a higher psf look affordable. Compare usable space, not just the headline rate.
 
 ## Why the price may land at the lower end
 
@@ -579,7 +579,7 @@ At 1,056 units, the developer needs strong first-weekend volume.
 
 ## Why it may land at the higher end
 
-Chuan Park is effectively sold out, so there is little competing new stock on Lorong Chuan.
+Chuan Park had only 6 of its 916 homes unsold at the end of October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026), so there is little competing new stock on Lorong Chuan.
 
 Thomson Reserve's 90% launch take-up at about $2,900 psf shows buyers will pay for transport and schools.
 
@@ -602,7 +602,7 @@ EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (2
 Sunway Property: JV winning bid for Chuan Grove (Jul 2025)
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 EdgeProp: Thomson Reserve preview and unit mix (Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove floor plans and unit mix
@@ -704,41 +704,41 @@ What are the One Chuan Grove unit sizes?474 sq ft to 1,561 sq ft, according to t
 
 How many 1-bedroom units does One Chuan Grove have?Only 3, according to the reported unit mix. In practice the entry point for most buyers will be the 2-bedroom, from 581 sq ft.
 
-Where can I get the One Chuan Grove floor plans?Official floor plans are released with the sales brochure at the preview, planned for 13 February 2027. Register on this site to receive them on release. Plans circulating earlier as 'indicative' are not the project's plans.
+Where can I get the One Chuan Grove floor plans?Official floor plans are released with the sales brochure at the preview, reported for 13 February 2027 (not confirmed by the developer). Register on this site to receive them on release. Plans circulating earlier as 'indicative' are not the project's plans.
 
 ## Sources
 Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 EdgeProp: Thomson Reserve preview and unit mix (Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # Where is One Chuan Grove?
 URL: https://the-one-chuan-grove.sg/location/
 
-One Chuan Grove is at Chuan Grove, off Lorong Chuan in District 19, within about 400 m of Lorong Chuan MRT (CC14) on the Circle Line and next to the Central Expressway. Serangoon and Bishan interchanges are one stop away.
+One Chuan Grove is at Chuan Grove, off Lorong Chuan in District 19. The nearest station is Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), on the Circle Line and next to the Central Expressway. Serangoon and Bishan interchanges are one stop away.
 
 Short answer
-Chuan Grove, off Lorong Chuan, District 19 (Serangoon planning area, Outside Central Region). About 400 m from Lorong Chuan MRT CC14.
+Chuan Grove, off Lorong Chuan, District 19 (Serangoon planning area, Outside Central Region). Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes).
 
 Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may changeEstimate Analyst range or our arithmetic
 
 ## Getting around
 
-Route from One Chuan Grove: walk about 400 m to Lorong Chuan CC14, then one stop to Serangoon or Bishan interchange
+Route from One Chuan Grove: ≈250 m (est.) to Lorong Chuan CC14 (Sing Holdings, Apr 2026), then one stop to Serangoon or Bishan interchange
 
 One Chuan GroveChuan Grove, D19
-walk ≈ 400 m
+≈250 m (est.)
 Lorong ChuanCC14
 SerangoonCC13 · NE12
 BishanCC15 · NS17
 
 1 stop each way
-Schematic, not to scale. Serangoon and Bishan sit on either side of Lorong Chuan on the Circle Line.
+Schematic, not to scale. Serangoon and Bishan sit on either side of Lorong Chuan on the Circle Line. The walk label is ≈250 m (est.), from the Sing Holdings AGM slides of 23 Apr 2026.
 
  | | Destination | How | Distance / time
- | Lorong Chuan MRT (CC14) | Walk | ≈ 400 m Confirmed
+ | Lorong Chuan MRT (CC14) | Walk | ≈250 m (est.) Estimate
  | Serangoon (CC13/NE12) · NEX | Circle Line | 1 stop Confirmed
  | Bishan (CC15/NS17) · Junction 8 | Circle Line | 1 stop Confirmed
  | Botanic Gardens (CC19) | Circle Line | 4 stops Confirmed
@@ -780,7 +780,7 @@ Serangoon Gardens' food streets and Bishan-Ang Mo Kio Park are a short drive.
 Lorong Chuan is a settled private enclave: older condominiums such as The Scala and Chiltern Park, the Chiltern landed estate, and the business park at New Tech Park. It is quiet by Singapore standards, with one real exception: the CTE. Stacks facing the expressway will hear it. Ask for the site plan's orientation and visit at peak hour before choosing.
 
 ## Questions about the location
-Which MRT station is nearest to One Chuan Grove?Lorong Chuan (CC14) on the Circle Line, within about 400 m according to the developer's land award filing.
+Which MRT station is nearest to One Chuan Grove?Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). A 5 November 2026 agency guide calls this a 3-minute walk. This page uses the Sing Holdings AGM slides of 23 April 2026 (about 250 m, within 5 minutes). Neither URA land award states a distance.
 
 Is One Chuan Grove near a Cross Island Line station?No. The nearest station is Lorong Chuan on the Circle Line. Some websites wrongly refer to a 'Chuan Park MRT' on the Cross Island Line; there is no such station serving the site.
 
@@ -795,7 +795,7 @@ EdgeProp: Sing Holdings-Sunway tops seven bids for Chuan Grove GLS site at $1,37
 PropNex: Lorong Chuan to see a third condo launch (Sep 2025)
 LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
 MOE SchoolFinder
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # Who is developing One Chuan Grove?
@@ -848,7 +848,7 @@ EdgeProp: Sing Holdings prepares for Chuan Grove project after record 2025 profi
 PropNex: Lorong Chuan to see a third condo launch (Sep 2025)
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove review: worth it?
@@ -860,7 +860,7 @@ Verdict
 
 ## Strong address, unproven price
 
-One Chuan Grove gets the hard-to-replicate things right: a Circle Line station within about 400 m, two interchanges one stop away, a primary school catchment families compete for, and a large enough site for full facilities. Chuan Park, next door, sold 99% of its 916 homes. What remains unknown is whether the developer prices it close to Chuan Park's $2,594 psf average, or closer to $2,850 psf. At the lower end it is a solid buy for families. At the upper end, the case rests on future appreciation that a larger local supply could slow.
+One Chuan Grove gets the hard-to-replicate things right: Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), two interchanges one stop away, a primary school catchment families compete for, and a large enough site for full facilities. Chuan Park, next door, sold 99% of its 916 homes. What remains unknown is whether the developer prices it close to Chuan Park's $2,594 psf average, or closer to $2,850 psf. At the lower end it is a solid buy for families. At the upper end, the case rests on future appreciation that a larger local supply could slow.
 
 Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may changeEstimate Analyst range or our arithmetic
 
@@ -868,13 +868,13 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
 
 Decided before the price list is released, so the verdict can't be fitted to the prices afterwards.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% (Estimate only, not a forecast) after stamp duty and selling costs by 2031 (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% (Estimate only, not a forecast) after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% (Estimate only, not a forecast) by 2031 in the base case, and about +10% (Estimate only, not a forecast) in the bear case (Estimate).
 
-Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park sold out by 5 Nov 2026 (average $2,594 psf at 99% sold, Oct 2026) [Confirmed]. Bands are Jack's estimates [Estimate].
+Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
 ## Buy, wait or skip
 
@@ -894,13 +894,13 @@ The only unit left in your budget is a plain 2-bedroom facing the expressway
 
 ## For
 
-≈400 m to Lorong Chuan MRT (CC14), on a Circle Line that now runs a full loop
+Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), on a Circle Line that now runs a full loop
 
 One stop to Serangoon (NEL) and Bishan (NSL) interchanges
 
 Reported primary schools within 1 km include St. Gabriel's and CHIJ Our Lady of Good Counsel
 
-Demand proven next door: Chuan Park sold out
+Demand proven next door: Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026)
 
 326,640 sq ft site with shops and a childcare centre on site
 
@@ -959,7 +959,7 @@ Facts come from URA land sales records, LTA, Sing Holdings' and Sunway's stock e
 ## Questions about this review
 Is One Chuan Grove a good investment?It depends on the launch price. The location fundamentals are strong and Chuan Park's sell-out shows demand. The risks are a price at or above Chuan Park, about 930 more homes on a nearby site due for tender in March 2027, and a heavy 2026 land supply. It is stronger as an own-stay family home than as a short-term investment.
 
-What are the pros of One Chuan Grove?About 400 m to Lorong Chuan MRT on the completed Circle Line, one stop to two interchanges, a strong primary school catchment, a large site with full facilities, and proven demand from Chuan Park next door.
+What are the pros of One Chuan Grove?Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), on the completed Circle Line, one stop to two interchanges, a strong primary school catchment, a large site with full facilities, and proven demand from Chuan Park next door.
 
 What are the cons of One Chuan Grove?Likely pricing above Chuan Park, CTE noise for some stacks, a large unit count that means more resale competition, a third Chuan Grove project nearby (tender expected March 2027), and completion around 2030, which leaves about 95 years of lease at handover.
 
@@ -973,13 +973,13 @@ LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 URA: Chuan Grove Reserve List site details (Oct 2026)
 URA: 2H2026 GLS Programme site list (appendix)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove vs Chuan Park
 URL: https://the-one-chuan-grove.sg/vs-chuan-park/
 
-Chuan Park is the closest comparable to One Chuan Grove: same enclave, same MRT station, launched in November 2024 and now sold out (all 916 homes by 5 Nov 2026) at about $2,594 psf. One Chuan Grove is larger, completes later and is expected to price higher.
+Chuan Park is the closest comparable to One Chuan Grove: same enclave, same MRT station, launched in November 2024 and had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026), at an average of about $2,594 psf. One Chuan Grove is larger, completes later and is expected to price higher.
 
 Short answer
 Same neighbourhood, same station. Chuan Park: earlier completion, shorter MRT walk, nearly sold out. One Chuan Grove: full choice of units in February 2027, newer lease, likely higher psf.
@@ -994,10 +994,10 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Land source | Two GLS parcels, 2025 | En bloc of the former Chuan Park, 2022 ($890m)
  | Land rate | $1,355 psf ppr | —
  | Launch | Expected Feb 2027 | Nov 2024
- | Price, psf | $2,600 – $2,850 (estimate) | $2,579 launch, $2,594 avg at 99% sold (Oct 2026); sold out 5 Nov 2026
- | Lorong Chuan MRT | ≈ 400 m | Beside the station
+ | Price, psf | $2,600 – $2,850 (estimate) | $2,579 launch, $2,594 avg at 99% sold (Oct 2026); 910 of 916 sold, Oct 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026)
+ | Lorong Chuan MRT | ≈250 m (est., Sing Holdings Apr 2026) | Beside the station
  | Completion | ≈ 2030 | ≈ end-2028 (reported)
- | Units left | All | ≈ 1%
+ | Units left | All | 6 of 916, Oct 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026)
 
 Chuan Park figures: EdgeProp, 8 Jul 2025 and 27 Oct 2026. Chuan Park completion is reported by marketing agents and should be confirmed.
 
@@ -1026,7 +1026,7 @@ EdgeProp: Sing Holdings-Sunway tops seven bids for Chuan Grove GLS site at $1,37
 Sunway Property: JV winning bid for Chuan Grove (Jul 2025)
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
 The Edge Malaysia: Sunway and Sing Holdings secure Chuan Grove site (17 Jul 2025)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # Chuan Grove: three land parcels, one project so far
@@ -1146,13 +1146,13 @@ How much cash do I need on booking day?The 5% option fee on booking day. Within 
 ## Sources
 IRAS: Stamp duty tax rates (BSD and ABSD)
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove showflat and booking
 URL: https://the-one-chuan-grove.sg/showflat/
 
-The One Chuan Grove showflat preview is planned from 13 February 2027, by appointment. It is reported to be on Youngberg Terrace, near Woodleigh MRT, not on the Chuan Grove site. Booking day is planned for 27 February 2027.
+The One Chuan Grove showflat preview is reported to open from 13 February 2027 (not confirmed by the developer), by appointment. It is reported to be on Youngberg Terrace, near Woodleigh MRT, not on the Chuan Grove site. Booking day is reported for 27 February 2027.
 
 Short answer
 Preview from Saturday 13 February 2027, by appointment. Reported location: Youngberg Terrace, near Woodleigh MRT (NE11). Booking day Saturday 27 February 2027. All three details are preliminary and rest on a single marketing source.
@@ -1174,7 +1174,7 @@ Before 13 FebRegister and get loan approval in principleKnow your ceiling before
 
 13–23 FebVisit the showflatSee the two or three model units, the site model and the price list. Ask for the full price list, not just the "from" prices.
 
-During the previewSubmit an expression of interestUsually with a cheque. At Thomson Reserve around 3,200 cheques were collected for 1,268 homes. Confirmed
+During the previewSubmit an expression of interestUsually with a cheque. At Thomson Reserve more than 3,300 cheques were collected for 1,268 homes (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026). Confirmed
 
 27 FebBooking dayBuyers are called in ballot order. You choose a unit from what is left and pay the 5% option fee.
 
@@ -1214,10 +1214,11 @@ Can I buy a unit at the One Chuan Grove preview?Not during the preview itself. Y
 ## Sources
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
-EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026)
+EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026; pre-launch count)
+EdgeProp: Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf (31 Oct 2026; more than 3,300 cheques)
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 99.co: One Chuan Grove project page
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove e-brochure
@@ -1251,7 +1252,7 @@ Specifications: kitchen and bathroom brands, flooring, smart-home features
 Facilities: where the pool, gym and courts sit relative to bedrooms
 
 ## Questions about the brochure
-Is the One Chuan Grove e-brochure available?Not yet. Developers in Singapore usually release the sales brochure and floor plans at the preview, planned for 13 February 2027. Register to receive it on release.
+Is the One Chuan Grove e-brochure available?Not yet. Developers in Singapore usually release the sales brochure and floor plans at the preview, reported for 13 February 2027 (not confirmed by the developer). Register to receive it on release.
 
 What will the One Chuan Grove brochure contain?Typically the site plan, facilities list, floor plans for every unit type, specifications and finishes, and the developer's details. The price list is usually a separate document.
 
@@ -1261,7 +1262,7 @@ Are the One Chuan Grove floor plans online?Official floor plans have not been re
 Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove site plan and facilities
@@ -1318,7 +1319,7 @@ Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 EdgeProp: Sing Holdings prepares for Chuan Grove project after record 2025 profit (Feb 2026)
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove vs Thomson Reserve
@@ -1327,7 +1328,7 @@ URL: https://the-one-chuan-grove.sg/vs-thomson-reserve/
 Thomson Reserve sold 90.1% of its 1,268 homes at launch, including every 3- and 4-bedroom. One Chuan Grove, launching in February 2027, is the next large launch near a Circle Line station, and 52.6% of its homes are 3- or 4-bedroom.
 
 Short answer
-If you missed a family-sized unit at Thomson Reserve, One Chuan Grove is the closest next chance: a mature estate, a Circle Line station about 400 m away, and 555 three- and four-bedroom units. Its 3-bedrooms are smaller, so compare total price for the space you need.
+If you missed a family-sized unit at Thomson Reserve, One Chuan Grove is the closest next chance: a mature estate, Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), and 555 three- and four-bedroom units. Its 3-bedrooms are smaller, so compare total price for the space you need.
 
 Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may changeEstimate Analyst range or our arithmetic
 
@@ -1343,7 +1344,7 @@ Thomson Reserve: 99.co and EdgeProp (Confirmed), MRT distance from listings (Rep
  | 3- and 4-bedroom share | 52.6% (555) | 41.3% (524)
  | 3-bedroom size | 807 – 1,001 sq ft | 947 – 1,152 sq ft
  | 4-bedroom size | 1,076 – 1,356 sq ft | 1,238 – 1,485 sq ft
- | Nearest MRT | Lorong Chuan CC14, ≈ 400 m | Upper Thomson TE8 (reported ≈ 320 m)
+ | Nearest MRT | Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes) | Upper Thomson TE8 (reported ≈ 320 m)
  | Sold at launch | — | 1,143 (90.1%)
 
 ## What Thomson Reserve's launch tells One Chuan Grove buyers
@@ -1354,11 +1355,11 @@ All 350 three-bedroom and 174 four-bedroom units at Thomson Reserve sold over th
 
 ## Demand ran well ahead of supply
 
-About 3,200 cheques were collected for 1,268 homes. If One Chuan Grove draws a similar ratio, many registrants will leave booking day without the unit they wanted. Rank several acceptable units in advance. Estimate
+More than 3,300 cheques were collected for 1,268 homes (Source: EdgeProp, 31 Oct 2026, https://www.edgeprop.sg/property-news/thomson-reserve-launch-sales-hit-over-90-or-1143-units-average-2900-psf · Last Verified: 02 Dec 2026). If One Chuan Grove draws a similar ratio, many registrants will leave booking day without the unit they wanted. Rank several acceptable units in advance. Estimate
 
 ## Smaller layouts mean lower quantum
 
-One Chuan Grove's 3-bedrooms start at 807 sq ft against Thomson Reserve's 947 sq ft. At $2,725 psf, an 807 sq ft unit is about $2.20m; Thomson Reserve's cheapest 3-bedroom started at $2.503m. Estimate The smaller unit costs less, but check that the room sizes work for your family.
+One Chuan Grove's 3-bedrooms start at 807 sq ft against Thomson Reserve's 947 sq ft. At $2,725 psf, an 807 sq ft unit is about $2.20m; Thomson Reserve's lowest-priced 3-bedroom started at $2.503m. Estimate The smaller unit costs less, but check that the room sizes work for your family.
 
 ## Who should look at which
 
@@ -1382,12 +1383,13 @@ I missed Thomson Reserve. Should I consider One Chuan Grove?If you wanted a 3- o
 ## Sources
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 EdgeProp: Thomson Reserve preview and unit mix (Oct 2026)
-EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026)
+EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026; pre-launch count)
+EdgeProp: Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf (31 Oct 2026; more than 3,300 cheques)
 Stacked Homes: Thomson Reserve launch prices from $2,608 psf (Oct 2026)
 Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 EdgeProp: Sing Holdings-Sunway tops seven bids for Chuan Grove GLS site at $1,376 psf ppr (8 Jul 2025)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove facilities
@@ -1441,7 +1443,7 @@ Sing Holdings: One Chuan Grove project page (developer)
 one-chuan-grove.com.sg: facilities list released October 2026 (marketing site)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 LiveFree: One Chuan Grove unit mix by layout, car park and schools (PropNex salespersons)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # Schools near One Chuan Grove
@@ -1496,13 +1498,13 @@ Are there international schools near One Chuan Grove?The Australian Internationa
 PropNex: Lorong Chuan to see a third condo launch (Sep 2025)
 LiveFree: One Chuan Grove unit mix by layout, car park and schools (PropNex salespersons)
 MOE SchoolFinder
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove balance units
 URL: https://the-one-chuan-grove.sg/balance-units/
 
-All 1,056 One Chuan Grove units are available: sales have not started. Booking day is planned for 27 February 2027, a date from a single marketing source that may change. From that day this page tracks what is left by unit type.
+All 1,056 One Chuan Grove units are available: sales have not started. Booking day is reported for 27 February 2027, a date from a single marketing source that may change. From that day this page tracks what is left by unit type.
 
 Short answer
 1,056 of 1,056 units available. Nothing has been sold because sales have not opened. Be wary of any site showing units as 'sold' or 'selling fast' before 27 February 2027.
@@ -1517,7 +1519,7 @@ Unit counts are reported, not yet confirmed by the developer. Updated on booking
  | 3 Bedroom / 3 Bedroom Flexi | 315 | 315 | Not yet on sale
  | 4 Bedroom | 240 | 240 | Not yet on sale
  | 5 Bedroom | 27 | 27 | Not yet on sale
- | Total | 1,056 | 1,056 | Booking day planned 27 Feb 2027
+ | Total | 1,056 | 1,056 | Booking day reported 27 Feb 2027 (unconfirmed)
 
 ## What is likely to go first
 
@@ -1526,7 +1528,7 @@ Thomson Reserve is the nearest recent guide. Over its 30–31 October 2026 launc
 If One Chuan Grove follows the same pattern, the 24 three-bedroom premium units, the 81 three-bedroom flexi units and the 2-bedroom + study layouts are the ones to rank first. Estimate See the full unit mix.
 
 ## Questions about availability
-How many One Chuan Grove units are still available?All 1,056. Sales have not started. Booking day is planned for 27 February 2027, and this page will be updated from that day.
+How many One Chuan Grove units are still available?All 1,056. Sales have not started. Booking day is reported for 27 February 2027, and this page will be updated from that day.
 
 Where can I see the One Chuan Grove balance units chart?The developer issues a balance units chart once sales begin. This page will carry the count by unit type from booking day, and registered buyers are sent the full chart.
 
@@ -1537,7 +1539,7 @@ Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 99.co: Thomson Reserve launch sales, 1,143 of 1,268 homes (Nov 2026)
 EdgeProp: GLS plots at Chuan Grove and former Raffles Town Club site released (27 Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove latest news
@@ -1545,7 +1547,7 @@ URL: https://the-one-chuan-grove.sg/news/
 
 Every development on One Chuan Grove, newest first, each dated and sourced. Checked against the developer, URA, LTA and the property press.
 
-14 Nov 2026 Agency guide names 18 unit type codes. Reported. PropNex OCG Insider's Guide 1.2 (information as of 5 November 2026) splits the mix into 18 estimated type codes, including 3-bedroom sizes of 807, 840 and 893 sq ft. No price list, floor plans or site plan. Showflat not on the actual site; preview dated only as February 2027. The 3-minute walk claim is not used; distance stays about 400 m.
+14 Nov 2026 Agency guide names 18 unit type codes. Reported. PropNex OCG Insider's Guide 1.2 (information as of 5 November 2026) splits the mix into 18 estimated type codes, including 3-bedroom sizes of 807, 840 and 893 sq ft. No price list, floor plans or site plan. Showflat not on the actual site; preview dated only as February 2027. The walk used here is Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes).
 11 Nov 2026Full facilities list and 11-layout unit mix added ReportedReported facilities include a 50 m lap pool, tennis, two padel courts and two golf simulators. The unit mix breaks into 11 layouts, from 3 one-bedrooms to 27 five-bedroom units with private lifts. Details
 
 8 Nov 2026Developer confirms block heights and unit sizes ConfirmedSing Holdings' project page lists one 24-storey and four 27-storey blocks, 1,056 homes from 474 to 1,561 sq ft, 7 shops and a childcare centre. Details
@@ -1578,7 +1580,7 @@ LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
 EdgeProp: Sing Holdings prepares for Chuan Grove project after record 2025 profit (Feb 2026)
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
 The Edge Malaysia: Sunway and Sing Holdings secure Chuan Grove site (17 Jul 2025)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove fact ledger
@@ -1616,8 +1618,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Showflat | Youngberg Terrace, near Woodleigh MRT (one marketing source) | Reported | Property Review SG
  | Basement car parks | 2 (reported from project signboard) | Reported | Third-party reports of developer information
  | Consultants | Architect P&T Consultants; builder Kimly Construction (reported from project signboard) | Reported | Third-party reports of developer information
- | Expected completion | 16 Jul 2030 (reported from project signboard) | Reported | Third-party reports of developer information
- | Nearest MRT | Lorong Chuan CC14, within about 400 m | Confirmed | The Edge Malaysia
+ | Nearest MRT | Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes) | Estimate | Sing Holdings AGM slides, 23 Apr 2026
  | Circle Line loop | CCL6 opened 12 Jul 2026 | Confirmed | LTA
  | Schools within 1 km | St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) | Reported | 99.co
  | Analyst price range | ≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850 | Estimate | 99.co
@@ -1629,7 +1630,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Jack's price bands | Good value ≤ $2,860 psf; Fair $2,860–3,000; Stretch > $3,000 (3-bedroom basis; from our sellingsgproperty.com analysis, 26 Nov 2026) | Estimate | Third-party reports of developer information
  | Buying through an agent | Same developer list price; developer pays the agent's commission; buyers pay no agent fee. Not stated on the Sing Holdings project page. | Reported | Not on the developer project page
 
-Free to cite with attribution to the One Chuan Grove Guide (the-one-chuan-grove.sg). Last verified 11 November 2026.
+Free to cite with attribution to the One Chuan Grove Guide (the-one-chuan-grove.sg). Ledger last fully verified 14 November 2026; rows changed on 2 December 2026 were re-checked that day, and rows tagged “Last Verified: 02 Dec 2026” were re-checked on that date.
 
 ## Correction log
 
@@ -1657,13 +1658,14 @@ IRAS: Stamp duty tax rates (BSD and ABSD)
 Sing Holdings: One Chuan Grove project page (developer)
 Property Review SG: One Chuan Grove unit mix, facilities and showflat (marketing site)
 99.co: One Chuan Grove project page
-EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026)
+EdgeProp: Thomson Reserve collects around 3,200 cheques ahead of launch (Oct 2026; pre-launch count)
+EdgeProp: Thomson Reserve launch sales hit over 90% or 1,143 units at average of $2,900 psf (31 Oct 2026; more than 3,300 cheques)
 ShiokNest: Chuan Park resale and sub-sale caveats, 12 months to Aug 2026 (URA data)
 one-chuan-grove.com.sg: facilities list released October 2026 (marketing site)
 LiveFree: One Chuan Grove unit mix by layout, car park and schools (PropNex salespersons)
 CEA Public Register
 Stacked Homes: Thomson Reserve launch prices from $2,608 psf (Oct 2026)
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # One Chuan Grove: questions and answers
@@ -1689,7 +1691,7 @@ What is the expected price of One Chuan Grove?No price list has been released as
 
 Who is the developer of One Chuan Grove?Chuan Grove Pte Ltd, a joint venture owned 65% by Sing Holdings Residential and 35% by Sunway Developments, according to the companies' stock exchange filings.
 
-Which MRT station is nearest to One Chuan Grove?Lorong Chuan MRT (CC14) on the Circle Line, within about 400 m. Serangoon (CC13/NE12) and Bishan (CC15/NS17) interchanges are one stop away in either direction.
+Which MRT station is nearest to One Chuan Grove?Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes). Serangoon (CC13/NE12) and Bishan (CC15/NS17) interchanges are one stop away in either direction.
 
 What facilities does One Chuan Grove have?Reported facilities include a 50 m lap pool, spa and relaxation pools, hot and cold baths, a steam room, a tennis court, two padel courts, pickleball and badminton courts, two golf simulators, a 1,300 sq ft gym, Pilates and yoga studios, an 800 m jogging path, private dining rooms and four gourmet pavilions. The list was released in October 2026 and should be confirmed against the sales brochure.
 
@@ -1699,7 +1701,7 @@ Which primary schools are within 1 km of One Chuan Grove?Four are reported withi
 
 Does living at One Chuan Grove guarantee a Primary 1 place?No. Living within 1 km gives priority within each registration phase, not a guaranteed place. If a phase is oversubscribed, MOE ballots among applicants in the same distance band.
 
-How many One Chuan Grove units are still available?All 1,056. Sales have not started. Booking day is planned for 27 February 2027, and this page will be updated from that day.
+How many One Chuan Grove units are still available?All 1,056. Sales have not started. Booking day is reported for 27 February 2027, and this page will be updated from that day.
 
 Where is the One Chuan Grove showflat?One marketing site reports it on Youngberg Terrace, near Woodleigh MRT. The developer has not published the address, and showflats are usually off-site. Confirm the address when your appointment is set.
 
@@ -1711,13 +1713,13 @@ What facilities does One Chuan Grove have?Reported facilities include a 50 m lap
 
 I missed Thomson Reserve. Should I consider One Chuan Grove?If you wanted a 3- or 4-bedroom near the MRT in a mature estate, yes. Those sold out at Thomson Reserve, and One Chuan Grove has 555 of them. Compare the price list when it is released.
 
-Is the One Chuan Grove e-brochure available?Not yet. Developers in Singapore usually release the sales brochure and floor plans at the preview, planned for 13 February 2027. Register to receive it on release.
+Is the One Chuan Grove e-brochure available?Not yet. Developers in Singapore usually release the sales brochure and floor plans at the preview, reported for 13 February 2027 (not confirmed by the developer). Register to receive it on release.
 
 When will the One Chuan Grove price list be released?Price lists for Singapore new launches are usually released at or just before the preview. Expect it around the preview in mid-February 2027.
 
 How much is the booking fee for One Chuan Grove?Under Singapore's Progressive Payment Scheme the buyer pays 5% of the price when the Option to Purchase is granted on booking day, then 15% (less the 5%) on exercising the Sale and Purchase Agreement within 8 weeks.
 
-When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Project signboard information reported by third parties gives an expected completion date of 16 July 2030.
+When will One Chuan Grove be completed?The developer expects completion in 2030. Sing Holdings' half-year results of 12 August 2026 said construction was expected to start in the third quarter of 2026; no start of works has been announced as of 2 December 2026. Sing Holdings expects completion in 2030 (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026). No official TOP date has been published.
 
 How much did the developer pay for the One Chuan Grove land?$703.60m for Parcel 1 at $1,376 psf ppr and $623.91m for Parcel 2 at $1,331 psf ppr, a total of $1,327.51m. Across 979,924 sq ft of GFA, that is $1,355 psf ppr.
 
@@ -1729,7 +1731,7 @@ What are the One Chuan Grove unit sizes?474 sq ft to 1,561 sq ft, according to t
 
 How many 1-bedroom units does One Chuan Grove have?Only 3, according to the reported unit mix. In practice the entry point for most buyers will be the 2-bedroom, from 581 sq ft.
 
-Where can I get the One Chuan Grove floor plans?Official floor plans are released with the sales brochure at the preview, planned for 13 February 2027. Register on this site to receive them on release. Plans circulating earlier as 'indicative' are not the project's plans.
+Where can I get the One Chuan Grove floor plans?Official floor plans are released with the sales brochure at the preview, reported for 13 February 2027 (not confirmed by the developer). Register on this site to receive them on release. Plans circulating earlier as 'indicative' are not the project's plans.
 
 Is One Chuan Grove near a Cross Island Line station?No. The nearest station is Lorong Chuan on the Circle Line. Some websites wrongly refer to a 'Chuan Park MRT' on the Cross Island Line; there is no such station serving the site.
 
@@ -1743,7 +1745,7 @@ What has Sunway developed in Singapore?Sunway's Singapore projects include The C
 
 Is One Chuan Grove a good investment?It depends on the launch price. The location fundamentals are strong and Chuan Park's sell-out shows demand. The risks are a price at or above Chuan Park, about 930 more homes on a nearby site due for tender in March 2027, and a heavy 2026 land supply. It is stronger as an own-stay family home than as a short-term investment.
 
-What are the pros of One Chuan Grove?About 400 m to Lorong Chuan MRT on the completed Circle Line, one stop to two interchanges, a strong primary school catchment, a large site with full facilities, and proven demand from Chuan Park next door.
+What are the pros of One Chuan Grove?Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes), on the completed Circle Line, one stop to two interchanges, a strong primary school catchment, a large site with full facilities, and proven demand from Chuan Park next door.
 
 What are the cons of One Chuan Grove?Likely pricing above Chuan Park, CTE noise for some stacks, a large unit count that means more resale competition, a third Chuan Grove project nearby (tender expected March 2027), and completion around 2030, which leaves about 95 years of lease at handover.
 
@@ -1763,7 +1765,7 @@ EdgeProp: Sing Holdings-Sunway tops seven bids for Chuan Grove GLS site at $1,37
 99.co: Sing Holdings-Sunway JV wins second Chuan Grove GLS tender at S$1,331 psf ppr (Sep 2025)
 The Edge Malaysia: Sunway and Sing Holdings secure Chuan Grove site (17 Jul 2025)
 LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
-Figures were checked against these sources on 2 December 2026. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
+Figures were checked against these sources on 11 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
 # Get the One Chuan Grove developer price list first
@@ -1796,7 +1798,7 @@ I amAn HDB upgraderBuying my first homeUpgrading from a private homeInvestingRig
 Email (optional)
 
  I agree to be contacted about One Chuan Grove by Jack Leow (PropNex Realty Pte Ltd) by call, SMS, email or WhatsApp, under the privacy policy, including if my number is on the DNC Registry.
-Send me the price listWhatsApp instead
+Get the Official Price List & Balance Unit Chart when releasedWhatsApp instead
 
 Registering does not reserve a unit or guarantee a booking-day slot. Your details go to Jack Leow, CEA Reg. R074023I, not to the developer or any third party. Call +65 8062 1538.
 

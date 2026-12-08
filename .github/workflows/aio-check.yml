@@ -1,0 +1,20 @@
+# Reads the HTML files in the checkout. It does not start a Netlify build.
+name: AIO markup check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: JSON-LD and Key Facts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check project pages
+        run: node ops/check-aio.mjs
