@@ -75,7 +75,7 @@ export const KEY_FACTS = [
   {
     name: 'Nearest MRT',
     q: 'What is the nearest MRT to One Chuan Grove?',
-    value: 'Lorong Chuan CC14, within about 400 m',
+    value: 'Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes)',
   },
 ];
 

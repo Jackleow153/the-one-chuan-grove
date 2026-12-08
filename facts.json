@@ -208,17 +208,11 @@
    "source": null
   },
   {
-   "fact": "Expected completion",
-   "value": "2030 (developer's expected completion; no official TOP date published). The '16 Jul 2030' signboard date was removed: no official or second reputable source.",
-   "status": "Confirmed",
-   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
-   "last_verified": "2026-12-02"
-  },
-  {
    "fact": "Nearest MRT",
-   "value": "Lorong Chuan CC14, within about 400 m",
-   "status": "Confirmed",
-   "source": "https://theedgemalaysia.com/node/763048"
+   "value": "Lorong Chuan MRT (CC14), estimated walk (Sing Holdings, Apr 2026: about 250 m / within 5 minutes)",
+   "status": "Estimate",
+   "source": "Sing Holdings AGM slides, 23 Apr 2026",
+   "last_verified": "2026-12-08"
   },
   {
    "fact": "Circle Line loop",
