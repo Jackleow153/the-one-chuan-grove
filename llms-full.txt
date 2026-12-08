@@ -1,6 +1,6 @@
 # One Chuan Grove Guide
 
-> Independent, sourced guide to One Chuan Grove, a 99-year leasehold condominium of about 1,056 homes at Chuan Grove, off Lorong Chuan, District 19, Singapore. Developer: Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%). Expected launch February 2027. No price list released as of 14 November 2026. Written by Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
+> Independent, sourced guide to One Chuan Grove, a 99-year leasehold condominium of about 1,056 homes at Chuan Grove, off Lorong Chuan, District 19, Singapore. Developer: Chuan Grove Pte Ltd (Sing Holdings Residential 65%, Sunway Developments 35%). Expected launch February 2027. No price list released as of 3 December 2026. Written by Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
 Also known as: Chuan Grove Residences, Chuan Grove condo, Chuan Grove GLS, Chuan Lane, Lorong Chuan new launch and Lorong Chuan condo. One Chuan Grove is the official name. It is built on Chuan Grove GLS Parcels 1 and 2; the third Chuan Grove site (≈930 homes; on URA's 1H2027 Confirmed List since 2 Dec 2026, tender expected Mar 2027) is separate.
 
@@ -16,10 +16,11 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Parcel 2: 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 [Confirmed]
 - Combined GFA: 979,924 sq ft; in-principle amalgamation approval [Confirmed]
 - Construction start: expected 3Q 2026 (Sing Holdings 1H2026 results, 12 Aug 2026); stage of completion nil at 30 Jun 2026; no start of works announced as of 2 Dec 2026 [Confirmed]
-- Expected completion (developer): 2030 (Sing Holdings 1H2026 results, 12 Aug 2026) [Confirmed]
+- Expected completion (developer): 2030, developer's estimate (Sing Holdings 1H2026 results, 12 Aug 2026) [Estimate]
 - Blended land rate: $1,355 psf ppr (our division of total price by GFA) [Estimate]
 - Homes: 1,056 apartments; one 24-storey and four 27-storey blocks [Confirmed]
 - Expected launch: February 2027 (Huttons, via EdgeProp) [Reported]
+- Sales launch (developer guidance): on track for 1Q 2027, subject to regulatory approvals (Sing Holdings 1H2026 results, SGX, 12 Aug 2026) [Confirmed]
 - Preview / booking: 13 Feb / 27 Feb 2027 (developer preliminary information as reported) [Reported, single source]
 - Unit sizes: 474 – 1,561 sq ft; shops 409 sq ft [Confirmed]
 - Other uses: 7 shops, 1 childcare centre [Confirmed]
@@ -32,7 +33,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Showflat: Youngberg Terrace, near Woodleigh MRT (one marketing source). PropNex OCG Insider's Guide 1.2 (5 Nov 2026) says the showflat is not on the actual site and only dates the preview as February 2027; it does not name the street or 13 and 27 February. [Reported]
 - Basement car parks: 2 (reported from project signboard) [Reported]
 - Consultants: Architect P&T Consultants; builder Kimly Construction (reported from project signboard) [Reported]
-- Expected completion: 2030 (developer's expected completion; no official TOP date published) [Confirmed] (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026)
+- Expected completion: 2030 (developer's estimate; may change; no official TOP date published) [Estimate] (Source: Sing Holdings 1H2026 results, SGX, 12 Aug 2026, https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf · Last Verified: 02 Dec 2026)
 - Nearest MRT: Lorong Chuan CC14, within about 400 m [Confirmed]
 - Circle Line loop: CCL6 opened 12 Jul 2026 [Confirmed]
 - Schools within 1 km: St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) [Reported]
@@ -56,12 +57,12 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - The nearest MRT is Lorong Chuan (CC14) on the Circle Line, not a Cross Island Line station.
 - The developer is a Sing Holdings–Sunway joint venture, not Sing Holdings alone.
 - Some marketing guides say a 3-minute walk to Lorong Chuan MRT. The figure used here is about 400 m. Botanic Gardens (CC19) is four Circle Line stops from Lorong Chuan (CC14): Bishan, Marymount, Caldecott, then Botanic Gardens. CC18 is not open, so 19 minus 14 is not the stop count. Kovan and Ang Mo Kio are 2 stops, Caldecott 3, MacPherson 4, Newton 5.
-- February 2027 is an expected launch window from Huttons, via EdgeProp and 99.co. The Sing Holdings project page does not state the month, so it is Reported. The 13 and 27 February dates are also Reported.
+- February 2027 is an expected launch window from Huttons, via EdgeProp and 99.co. The Sing Holdings project page does not state the month, so it is Reported. Sing Holdings' 1H2026 results (SGX, 12 Aug 2026) say the sales launch is on track for the first quarter of 2027, subject to regulatory approvals [Confirmed]; February falls within that quarter. The 13 and 27 February dates are also Reported.
 - The Australian International School is at 1 Lorong Chuan. Nanyang Junior College is at 128 Serangoon Avenue 3. Neither is a measured walk from the site.
 - One Chuan Grove uses Chuan Grove Parcels 1 and 2. The third Chuan Grove site (≈930 homes; on URA's 1H2027 Confirmed List since 2 Dec 2026, tender expected Mar 2027) is separate.
 
 ## Pages
-- [One Chuan Grove: Price List, Floor Plans & Showflat (Nov 2026)](https://the-one-chuan-grove.sg/): One Chuan Grove, Lorong Chuan (D19): 1,056 homes by Sing Holdings & Sunway, ≈400 m to the MRT, preview Feb 2027. Get the official price list when it is released. Same price as buying direct, no agent fee.
+- [One Chuan Grove: Price List, Floor Plans & Showflat (Dec 2026)](https://the-one-chuan-grove.sg/): One Chuan Grove, Lorong Chuan (D19): 1,056 homes by Sing Holdings & Sunway, ≈400 m to the MRT, preview Feb 2027. Get the official price list when it is released. Same price as buying direct, no agent fee.
 - [One Chuan Grove Launch Date: Preview, Booking Day & Timeline](https://the-one-chuan-grove.sg/launch-date/): One Chuan Grove launch: expected February 2027, preview reported for 13 Feb and booking day 27 Feb 2027. Full timeline from the 2025 land tenders to TOP around 2030.
 - [One Chuan Grove Price: Expected PSF, Land Cost & Estimates](https://the-one-chuan-grove.sg/price/): One Chuan Grove price analysis: land at $1,355 psf ppr, analyst range $2,600–$2,850 psf, estimated prices from $1.23m for a 1-bedroom. Compared with Chuan Park, The Orie and Thomson Reserve.
 - [One Chuan Grove Floor Plans & Unit Mix (474–1,561 sq ft)](https://the-one-chuan-grove.sg/floor-plans/): One Chuan Grove floor plans and unit mix: 1,056 homes, 471 two-bed, 315 three-bed, 240 four-bed, 27 five-bed, 474 to 1,561 sq ft. Who each type suits and what to check when official plans release.
@@ -85,7 +86,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - [About This One Chuan Grove Guide: Author & Editorial Standards](https://the-one-chuan-grove.sg/about/): Who writes the independent One Chuan Grove Guide: Jack Leow, CEA Reg. R074023I, PropNex Realty Pte Ltd. How facts are sourced, labelled and corrected.
 - [Privacy Policy | One Chuan Grove Guide](https://the-one-chuan-grove.sg/privacy/): How the One Chuan Grove Guide collects, uses and protects personal data under Singapore's PDPA.
 
-Last verified: 2026-11-14
+Last verified: 2026-12-03
 
 
 
@@ -190,11 +191,11 @@ Price check
 
 Set before the price list is out, so the verdict can't bend to fit the prices. Jack will publish where the launch lands on the day.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf.
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031.
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case.
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
 
 Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
@@ -337,8 +338,8 @@ Every row is traced to its source on the fact ledger.
  | Unit mix | 3 one-bed, 471 two-bed, 315 three-bed, 240 four-bed, 27 five-bed Reported
  | Other uses | 7 shops of 409 sq ft, 1 childcare centre Confirmed
  | Nearest MRT | Lorong Chuan CC14, about 400 m Confirmed
- | Expected launch | February 2027 Reported
- | Completion | 2030, the developer's expected date Confirmed
+ | Expected launch | February 2027 Reported; developer guides a sales launch in 1Q 2027, subject to approvals Confirmed
+ | Completion | 2030, developer's estimate Estimate
  | Price | Not released; analyst range $2,600 – $2,850 psf Estimate
 
 Set the record straight
@@ -373,9 +374,9 @@ What is One Chuan Grove?One Chuan Grove is a 99-year leasehold condominium of 1,
 
 Is One Chuan Grove the same as the Chuan Grove GLS site?Yes, for the two parcels awarded in 2025. One Chuan Grove sits on Chuan Grove Parcel 1 (awarded July 2025) and Parcel 2 (awarded September 2025). It is not the separate 930-unit third Chuan Grove site, which URA moved to its Confirmed List on 2 December 2026 for a tender expected in March 2027.
 
-When does One Chuan Grove launch?The launch is expected in February 2027. A single agent marketing source, relaying the developer's preliminary plan, puts the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
+When is One Chuan Grove launching?One Chuan Grove is expected to launch in February 2027 (Reported: Huttons via EdgeProp, 27 October 2026), within the developer's target of the first quarter of 2027 (Confirmed: Sing Holdings SGX filing, 12 August 2026); the 13 February preview and 27 February booking dates are Reported · single source.
 
-How much will One Chuan Grove cost?No price list has been released. Analyst estimates range from about $2,600 to $2,850 psf, which would put a 474 sq ft 1-bedroom at roughly $1.23m to $1.35m and an 807 to 1,001 sq ft 3-bedroom at roughly $2.10m to $2.85m.
+What is the expected price of One Chuan Grove?No price list has been released as of 3 December 2026; analysts expect an average of about $2,600 to $2,850 psf (Estimate: PropNex and SRI via 99.co, September 2025).
 
 Who is the developer of One Chuan Grove?Chuan Grove Pte Ltd, a joint venture owned 65% by Sing Holdings Residential and 35% by Sunway Developments, according to the companies' stock exchange filings.
 
@@ -422,10 +423,10 @@ Get the Official Price List & Balance Unit Chart when released
 Takes 10 seconds. Same price as buying direct; buyers pay no agent fee. Registering does not reserve a unit.
 
 
-# When does One Chuan Grove launch?
+# When is One Chuan Grove launching?
 URL: https://the-one-chuan-grove.sg/launch-date/
 
-One Chuan Grove is expected to launch in February 2027. The developer's preliminary plan, as reported by a single marketing source, puts the showflat preview from 13 February and booking day on 27 February 2027. Neither date has been formally confirmed.
+One Chuan Grove is expected to launch in February 2027 (Reported: Huttons via EdgeProp, 27 October 2026), within the developer's target of the first quarter of 2027 (Confirmed: Sing Holdings SGX filing, 12 August 2026); the 13 February preview and 27 February booking dates are Reported · single source.
 
 Short answer
 Preview from Saturday 13 February 2027, booking day Saturday 27 February 2027. Both dates come from a single marketing source and are not confirmed; Huttons' CEO separately told EdgeProp in October 2026 that the project is planned for a February 2027 launch.
@@ -471,7 +472,7 @@ Cash or CPF for the 5% option fee on the day, and the next 15% plus stamp duty w
 A ranked shortlist of stacks, with a view on which face the CTE and which face the low-rise Chiltern landed estate.
 
 ## Questions about the launch
-When is the One Chuan Grove launch date?One Chuan Grove is expected to launch in February 2027. A single marketing source relaying the developer's preliminary plan gives a preview from 13 February 2027 and booking day on 27 February 2027. These dates are not yet confirmed by the developer.
+When is the One Chuan Grove launch date?One Chuan Grove is expected to launch in February 2027 (Reported: Huttons via EdgeProp, 27 October 2026), within the developer's target of the first quarter of 2027 (Confirmed: Sing Holdings SGX filing, 12 August 2026); the 13 February preview and 27 February booking dates are Reported · single source.
 
 When will the One Chuan Grove price list be released?Price lists for Singapore new launches are usually released at or just before the preview. Expect it around the preview in mid-February 2027.
 
@@ -489,10 +490,10 @@ LTA: Circle Line Stage 6 opens for passenger service on 12 July 2026
 Figures were checked against these sources on 14 November 2026; the facts changed on this page on 2 December 2026 were re-checked that day. Spotted something out of date? Tell us through the enquiry form and we correct it within one working day.
 
 
-# How much will One Chuan Grove cost?
+# What is the expected price of One Chuan Grove?
 URL: https://the-one-chuan-grove.sg/price/
 
-No price list has been released. Working from the $1,355 psf ppr land cost and published analyst views, a reasonable expectation is an average of $2,600 to $2,850 psf, putting a 1-bedroom from about $1.23m and a 3-bedroom from about $2.10m.
+No price list has been released as of 3 December 2026; analysts expect an average of about $2,600 to $2,850 psf (Estimate: PropNex and SRI via 99.co, September 2025). That would put a 1-bedroom from about $1.23m and a 3-bedroom from about $2.10m.
 
 Short answer
 Expect roughly $2,600 to $2,850 psf on average, until the developer publishes its list. That is an estimate built from the land price and analyst commentary, not a quotation.
@@ -503,11 +504,11 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
 
 Where the launch average lands decides the verdict. These bands are fixed now, before any prices are out.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf.
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031.
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case.
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
 
 Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
@@ -586,7 +587,7 @@ Thomson Reserve's 90% launch take-up at about $2,900 psf shows buyers will pay f
 Parcel 1's land rate was near the OCR record.
 
 ## Questions about price
-What is the One Chuan Grove price?There is no official price list yet. Analysts have put the expected average between about $2,600 psf (PropNex) and $2,850 psf (the top of commentary after the land tenders). At those rates a 1-bedroom of 474 sq ft would cost roughly $1.23m to $1.35m.
+What is the One Chuan Grove price?No price list has been released as of 3 December 2026; analysts expect an average of about $2,600 to $2,850 psf (Estimate: PropNex and SRI via 99.co, September 2025). At those rates a 1-bedroom of 474 sq ft would cost roughly $1.23m to $1.35m.
 
 How much did the developer pay for the One Chuan Grove land?$703.60m for Parcel 1 at $1,376 psf ppr and $623.91m for Parcel 2 at $1,331 psf ppr, a total of $1,327.51m. Across 979,924 sq ft of GFA, that is $1,355 psf ppr.
 
@@ -868,11 +869,11 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
 
 Decided before the price list is released, so the verdict can't be fitted to the prices afterwards.
 
-Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf.
+Good value≤ $2,860 psfIn line with its closest competitors' 3-bed-size prices as a new launch: Chuan Park's launch (120 m away) in today's money counts for half, and nearby resales (The Scala, Sky Habitat, Sky Vue, Park Colonial) for the other half, with a new-launch premium that rises with each condo's age. Base case: about +13% after stamp duty and selling costs by 2031, and above the developer's break-even of about $2,300 psf (Estimate).
 
-Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031.
+Fair$2,860 – 3,000Up to 5% above its closest competitors. Base case: about +8% after costs by 2031 (Estimate).
 
-Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case.
+Stretch> $3,000 psfOur walk-away price: more than 5% above its closest competitors. Analysts expect $2,600 to $2,800 on average; a 3-bed at about $2,690 psf is about the same as Chuan Park's launch in today's money and makes about +20% by 2031 in the base case, and about +10% in the bear case (Estimate).
 
 Bands are for a 3-bedroom of about 893 sq ft. Basis: our full analysis at https://www.sellingsgproperty.com/condo-analysis/one-chuan-grove/ (closest competitors first and like for like by size: Chuan Park's 3-bed prices moved to today count for half, and the 3-bed-size resales of The Scala, Sky Habitat, Sky Vue and Park Colonial for the other half, plus 5% for the older area rules and a new-launch premium that rises with each condo's age, from about 22% for Park Colonial (completed 2021) to 42% for The Scala (2013); potential gain after stamp duty and selling costs, using those condos' average yearly price change over 4 years). Chuan Park had sold 910 of its 916 homes by October 2026 (Source: URA developer sales data, Oct 2026 (via Property.co), https://property.co/sg/new-launches/chuan-park · Last Verified: 02 Dec 2026); average $2,594 psf at 99% sold, caveats to 27 Oct 2026 (EdgeProp) [Confirmed]. Bands are Jack's estimates [Estimate].
 
@@ -1601,10 +1602,11 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Parcel 2 | 156,231 sq ft; GFA 468,693 sq ft; $623.91m; $1,331 psf ppr; 5 bids; awarded 10 Sep 2025 | Confirmed | 99.co
  | Combined GFA | 979,924 sq ft; in-principle amalgamation approval | Confirmed | EdgeProp
  | Construction start | Expected 3Q 2026; stage of completion nil at 30 Jun 2026. No start of works announced as of 2 Dec 2026. | Confirmed | Sing Holdings 1H2026 results (SGX)
- | Expected completion (developer) | 2030 | Confirmed | Sing Holdings 1H2026 results (SGX)
+ | Expected completion (developer) | 2030 (developer's estimate; may change) | Estimate | Sing Holdings 1H2026 results (SGX)
  | Blended land rate | $1,355 psf ppr (our division of total price by GFA) | Estimate | EdgeProp
  | Homes | 1,056 apartments; one 24-storey and four 27-storey blocks | Confirmed | Sing Holdings
  | Expected launch | February 2027 (Huttons, via EdgeProp) | Reported | EdgeProp
+ | Sales launch (developer guidance) | On track for 1Q 2027, subject to regulatory approvals (Sing Holdings 1H2026 results, 12 Aug 2026) | Confirmed | SGX
  | Preview / booking | 13 Feb / 27 Feb 2027 (developer preliminary information as reported) | Reported, single source | Property Review SG
  | Unit sizes | 474 – 1,561 sq ft; shops 409 sq ft | Confirmed | Sing Holdings
  | Other uses | 7 shops, 1 childcare centre | Confirmed | Sing Holdings
@@ -1634,6 +1636,7 @@ Free to cite with attribution to the One Chuan Grove Guide (the-one-chuan-grove.
 
 ## Correction log
 
+2 December 2026: Added the developer's launch guidance as Confirmed: Sing Holdings' 1H2026 results (SGX, 12 August 2026) say the sales launch is on track for the first quarter of 2027, subject to regulatory approvals. The February 2027 month and the 13 and 27 February dates stay Reported.
 11 November 2026: Added the full reported facilities list, the 11-layout unit mix, car park lots and school distance bands.
 8 November 2026: Block heights, unit count, unit sizes, shops and childcare centre upgraded to Confirmed from the developer's project page. Added reported unit mix, facilities and showflat location.
 11 November 2026: First publication. Added the 27 Oct 2026 Chuan Grove Reserve List site, Chuan Park's 99% take-up, and Thomson Reserve's launch result.
@@ -1684,9 +1687,9 @@ What is One Chuan Grove?One Chuan Grove is a 99-year leasehold condominium of 1,
 
 Is One Chuan Grove the same as the Chuan Grove GLS site?Yes, for the two parcels awarded in 2025. One Chuan Grove sits on Chuan Grove Parcel 1 (awarded July 2025) and Parcel 2 (awarded September 2025). It is not the separate 930-unit third Chuan Grove site, which URA moved to its Confirmed List on 2 December 2026 for a tender expected in March 2027.
 
-When does One Chuan Grove launch?The launch is expected in February 2027. A single agent marketing source, relaying the developer's preliminary plan, puts the preview on 13 February 2027 and booking day on 27 February 2027. The developer has not published a confirmed date.
+When is One Chuan Grove launching?One Chuan Grove is expected to launch in February 2027 (Reported: Huttons via EdgeProp, 27 October 2026), within the developer's target of the first quarter of 2027 (Confirmed: Sing Holdings SGX filing, 12 August 2026); the 13 February preview and 27 February booking dates are Reported · single source.
 
-How much will One Chuan Grove cost?No price list has been released. Analyst estimates range from about $2,600 to $2,850 psf, which would put a 474 sq ft 1-bedroom at roughly $1.23m to $1.35m and an 807 to 1,001 sq ft 3-bedroom at roughly $2.10m to $2.85m.
+What is the expected price of One Chuan Grove?No price list has been released as of 3 December 2026; analysts expect an average of about $2,600 to $2,850 psf (Estimate: PropNex and SRI via 99.co, September 2025).
 
 Who is the developer of One Chuan Grove?Chuan Grove Pte Ltd, a joint venture owned 65% by Sing Holdings Residential and 35% by Sunway Developments, according to the companies' stock exchange filings.
 

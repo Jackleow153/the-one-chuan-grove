@@ -1,7 +1,7 @@
 {
  "project": "One Chuan Grove",
  "url": "https://the-one-chuan-grove.sg/",
- "verified": "2026-12-02",
+ "verified": "2026-12-03",
  "author": {
   "name": "Jack Leow",
   "cea": "R074023I",
@@ -97,10 +97,10 @@
   },
   {
    "fact": "Expected completion (developer)",
-   "value": "2030",
-   "status": "Confirmed",
+   "value": "2030 (developer's estimate; may change)",
+   "status": "Estimate",
    "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
-   "last_verified": "2026-12-02"
+   "last_verified": "2026-12-03"
   },
   {
    "fact": "Blended land rate",
@@ -122,6 +122,12 @@
    "developer_statement": "Launch targeted for 1Q2027, subject to regulatory approvals (Sing Holdings 1H2026 results, SGX, 12 Aug 2026)",
    "developer_source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf",
    "last_verified": "2026-12-02"
+  },
+  {
+   "fact": "Sales launch (developer guidance)",
+   "value": "On track for 1Q 2027, subject to regulatory approvals (Sing Holdings 1H2026 results, 12 Aug 2026)",
+   "status": "Confirmed",
+   "source": "https://links.sgx.com/1.0.0/corporate-announcements/C42H17063LQXALOI/900602_SHL_1H2026.pdf"
   },
   {
    "fact": "Preview / booking",

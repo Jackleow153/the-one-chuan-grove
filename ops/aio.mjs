@@ -44,7 +44,7 @@ export const EXCLUDE = new Set([
  * and schema match. The project name is the table caption, not a seventh row.
  * Left out: unit mix (reported, one source), a selling price (none confirmed,
  * so the listing has no offers), and the 16 July 2030 signboard date.
- * Est. TOP is the confirmed developer completion year, 2030.
+ * Est. TOP is the developer's estimate for 2030, not an official TOP date.
  */
 export const KEY_FACTS = [
   {
@@ -70,7 +70,7 @@ export const KEY_FACTS = [
   {
     name: 'Est. TOP',
     q: 'What is the estimated TOP of One Chuan Grove?',
-    value: '2030',
+    value: "2030 (developer's estimate; may change)",
   },
   {
     name: 'Nearest MRT',
@@ -312,7 +312,7 @@ function keyFactsBlock() {
 <div class="wrap">
 <h2 id="key-facts-heading">Key Facts at a Glance</h2>
 <div class="tbl"><table class="ledger">
-<caption>Key Facts at a Glance for One Chuan Grove. Each detail is repeated word for word in the questions under this table and in this page's structured data. Est. TOP is the developer's expected completion year. No developer price list has been released. Last updated <time datetime="${UPDATED}">${UPDATED_LABEL}</time>.</caption>
+<caption>Key Facts at a Glance for One Chuan Grove. Each detail is repeated word for word in the questions under this table and in this page's structured data. Est. TOP is the developer's estimate for completion, not an official TOP date. No developer price list has been released. Last updated <time datetime="${UPDATED}">${UPDATED_LABEL}</time>.</caption>
 <thead><tr><th scope="col">Fact</th><th scope="col">Detail</th></tr></thead>
 <tbody>${rows}</tbody>
 </table></div>
