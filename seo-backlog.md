@@ -11,8 +11,7 @@ Created 21 November 2026 from the Phase 1 audit.
 4. **Rental and exit analysis**: Chuan Park and nearby resale rents and caveat psf, likely rental yield by unit type (information gain for investors).
 5. **Comparison vs other 2026-2027 D19 / OCR launches**: only as a section on `/review/` or a real comparison page with data, never a thin page per competitor.
 6. **IndexNow ping** after each deploy is in the daily procedure; check Bing Webmaster Tools that submissions are accepted (key file is at the root).
-7. **Desktop nav** shows 7 links and omits Launch date and FAQ, two high-intent pages; consider swapping in "Launch date" for one of the two comparison links once launch nears.
-8. **Home title month** "(Nov 2026)": keep the month only while the page truly changes that month (section 5); review on the first daily run in December.
+7. **Home title month** "(Nov 2026)": keep the month only while the page truly changes that month (section 5); review on the first daily run in December.
 
 ## Declined by Jack (21 Nov 2026)
 - Showflat location single-source: leave the wording as it is.
@@ -31,3 +30,4 @@ Created 21 November 2026 from the Phase 1 audit.
 
 ## Done on Mondays
 - 23 Nov 2026: launch kit in `ops/launch-kit.md` (former item 1): paste-ready price list section for `/price/`, sales results section and balance-unit steps for `/balance-units/`, and the list of pages, schema and files to update on release. Kept in `ops/` (never served) so nothing is indexed or added to page weight before real data exists.
+- 14 Dec 2026: desktop nav (former item 7) now shows "Launch date" (after Showflat) instead of "vs Thomson Reserve", on all 25 pages, with the preview two months away. vs Thomson Reserve stays in the mobile menu and related-page links. Same 7 links, shorter label, no layout change from 1280 px up. SERP check of the price / floor plan / launch date queries: no developer, URA or press updates since 3 Dec; results are 99.co listings, agent pages and blogs repeating 13 Feb / 27 Feb and analyst $2,600-2,800 psf. Nothing new to add to the backlog.
