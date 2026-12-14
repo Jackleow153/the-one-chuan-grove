@@ -1,7 +1,7 @@
 {
  "project": "One Chuan Grove",
  "url": "https://the-one-chuan-grove.sg/",
- "verified": "2026-12-03",
+ "verified": "2026-12-14",
  "author": {
   "name": "Jack Leow",
   "cea": "R074023I",
@@ -127,10 +127,9 @@
   },
   {
    "fact": "Preview / booking",
-   "value": "13 Feb / 27 Feb 2027 (developer preliminary information as reported)",
+   "value": "13 Feb / 27 Feb 2027 (developer preliminary information as reported in several agency materials)",
    "status": "Reported",
-   "source": "https://propertyreviewsg.com/one-chuan-grove/",
-   "single_source": true
+   "source": "https://propertyreviewsg.com/one-chuan-grove/"
   },
   {
    "fact": "Unit sizes",
@@ -229,7 +228,7 @@
   },
   {
    "fact": "Analyst price range",
-   "value": "≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850",
+   "value": "≈ $2,600 (PropNex) to $2,800 (SRI) psf",
    "status": "Estimate",
    "source": "https://www.99.co/singapore/insider/sing-holdings-sunway-second-chuan-grove-gls/"
   },

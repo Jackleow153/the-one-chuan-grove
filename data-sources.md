@@ -56,3 +56,11 @@ When a figure changes: update the site, `facts.json`, `llms.txt` and this file, 
 - Preview 13 Feb / booking 27 Feb 2027: label "Reported · single source" → "Reported" (now repeated in several agency materials; not confirmed by the developer).
 - Facilities: "About 20 facilities" → 54 numbered items on the developer's preliminary site plan (Nov 2026) as published in agency materials; blocks numbered 1, 3, 7, 9, 11. Reported, preliminary. Pages: /facilities/, /site-plan/.
 - Not adopted (sources conflict or unverified): which block is 24 storeys (agency pages disagree), the 40-stack schematic and unit-per-stack detail (developer brochure content; Jack's decision), unit-mix label upgrade, Business Times 8 Dec 2026 citation (not checked), CBRE/SRI $2,700–2,850 psf, showflat postal code and Tre Ver detail.
+
+## 2026-12-14 · round 2
+- Analyst range: $2,600–2,850 → $2,600–2,800 psf. Basis: PropNex ≈ $2,600 and SRI $2,800 (99.co, Sep 2025); the $2,850 top rested on unattributed "some commentary" and is dropped. All estimated quanta recomputed (low = smallest × $2,600, high = largest × $2,800); calculator options $2,600 / $2,700 / $2,800; price card re-rendered as /assets/price-card-v3.jpg (v2 removed). Jack's own price bands unchanged.
+- "No price list released" rechecked 14 Dec 2026.
+- Chuan Park: units-left cell "≈ 1%" → none (sold out 5 Nov 2026); "remaining units" → sub-sales or resales.
+- Preview/appointments/booking chips on /showflat/ and the ledger: single source → Reported (several agency materials).
+- /faq/: three duplicated questions removed (facilities, primary schools, 1-bedroom count), from the page and its FAQPage JSON-LD.
+- Not adopted: Block 3 as the 24-storey block, Flow/Reflection/Ripple zones and the item list (not found in a checkable source), CBRE $2,700–2,750, Chuan Park final sale at $2,640 psf, unit-mix label upgrade (ERA tentative mix not seen), showflat postal code.
