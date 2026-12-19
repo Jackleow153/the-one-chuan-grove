@@ -38,6 +38,7 @@ Each fact is labelled Confirmed (URA, LTA, SGX/Bursa filings, major press), Repo
 - Circle Line loop: CCL6 opened 12 Jul 2026 [Confirmed]
 - Schools within 1 km: St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) [Reported]
 - Analyst price range: ≈ $2,600 (PropNex) to $2,800 (SRI) psf [Estimate]
+- Stacked Homes model: ≈ $3,104 psf (estimated breakeven $2,483 psf + 25% median developer margin; 16 Dec 2026) [Estimate] https://stackedhomes.com/2026s-land-bids-mean-upcoming-condo/
 - Chuan Park: 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 [Confirmed]
 - Thomson Reserve: 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 [Confirmed]
 - Reserve List site: 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 [Confirmed]
@@ -561,6 +562,7 @@ Try any size and psf in the price and stamp duty calculator.
 
  | | Project | Basis | psf
  | One Chuan Grove | Analyst range | $2,600 – $2,800
+ | One Chuan Grove | Stacked Homes model, Dec 2026 (breakeven + 25% margin) | ≈ $3,104
  | Chuan Park (916 units, Lorong Chuan) | Launch weekend, Nov 2024 | $2,579
  | Chuan Park | Average, 99% sold, Oct 2026 | $2,594
  | Thomson Reserve (1,268 units, D20) | Launch average, Oct 2026 | ≈ $2,900
@@ -1621,6 +1623,7 @@ Confirmed URA, LTA, filings, major pressReported Preliminary or third-party, may
  | Circle Line loop | CCL6 opened 12 Jul 2026 | Confirmed | LTA
  | Schools within 1 km | St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) | Reported | 99.co
  | Analyst price range | ≈ $2,600 (PropNex) to $2,800 (SRI) psf | Estimate | 99.co
+ | Stacked Homes model | ≈ $3,104 psf: estimated breakeven $2,483 psf + 25% median developer margin (16 Dec 2026) | Estimate | Stacked Homes
  | Chuan Park | 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 | Confirmed | EdgeProp
  | Thomson Reserve | 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 | Confirmed | 99.co
  | Reserve List site | 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 | Confirmed | URA

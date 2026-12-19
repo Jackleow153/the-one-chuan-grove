@@ -36,6 +36,7 @@ When a figure changes: update the site, `facts.json`, `llms.txt` and this file, 
 | Circle Line loop | CCL6 opened 12 Jul 2026 | Confirmed | https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/5/news-releases/circle-line-stage-6-to-open-for-public-preview-on-4-july-2026.html |
 | Schools within 1 km | St. Gabriel's, Kuo Chuan Presbyterian, CHIJ OLGC, Yangzheng (reported) | Reported | https://www.99.co/singapore/insider/sing-holdings-sunway-second-chuan-grove-gls/ |
 | Analyst price range | ≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850 | Estimate | https://www.99.co/singapore/insider/sing-holdings-sunway-second-chuan-grove-gls/ |
+| Stacked Homes model | ≈ $3,104 psf = estimated breakeven $2,483 psf × 1.25 (median developer margin of 2025–2026 launches); land $1,355 psf ppr; expected launch 1H 2027 (published 16 Dec 2026). Formula, not an analyst forecast. Proposed on branch claude/stacked-estimate-20261219, not on main. | Estimate | https://stackedhomes.com/2026s-land-bids-mean-upcoming-condo/ |
 | Chuan Park | 916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026 | Confirmed | https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential |
 | Thomson Reserve | 1,143 of 1,268 sold, ≈ $2,900 psf, 30–31 Oct 2026 | Confirmed | https://www.99.co/singapore/insider/thomson-reserve-launch-sales/ |
 | Reserve List site | 31,695.7 sqm; GFA 79,240 sqm; ≈ 930 homes; released 27 Oct 2026 | Confirmed | https://www.ura.gov.sg/news/media/pr26-75/ |
@@ -64,3 +65,7 @@ When a figure changes: update the site, `facts.json`, `llms.txt` and this file, 
 - Preview/appointments/booking chips on /showflat/ and the ledger: single source → Reported (several agency materials).
 - /faq/: three duplicated questions removed (facilities, primary schools, 1-bedroom count), from the page and its FAQPage JSON-LD.
 - Not adopted: Block 3 as the 24-storey block, Flow/Reflection/Ripple zones and the item list (not found in a checkable source), CBRE $2,700–2,750, Chuan Park final sale at $2,640 psf, unit-mix label upgrade (ERA tentative mix not seen), showflat postal code.
+
+## 2026-12-19 · daily run
+- New source: Stacked Homes, "2026's land bids" (16 Dec 2026), estimates One Chuan Grove could launch at about $3,104 psf (breakeven $2,483 psf + 25% median developer margin; land $1,355 psf ppr, matching our blended figure; launch 1H 2027, "February" per agent Norman Koh). It sits above the $2,600-2,800 psf analyst range on the site, so it is proposed on branch `claude/stacked-estimate-20261219` (/price/ short answer and comparison table, /facts/ ledger, facts.json, llms.txt, llms-full.txt) for Jack's approval. Analyst range unchanged.
+- No developer, URA or press update on preview, price list, floor plans or sales (searched all aliases, 19 Dec 2026).
