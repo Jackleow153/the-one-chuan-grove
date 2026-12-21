@@ -64,3 +64,7 @@ When a figure changes: update the site, `facts.json`, `llms.txt` and this file, 
 - Preview/appointments/booking chips on /showflat/ and the ledger: single source → Reported (several agency materials).
 - /faq/: three duplicated questions removed (facilities, primary schools, 1-bedroom count), from the page and its FAQPage JSON-LD.
 - Not adopted: Block 3 as the 24-storey block, Flow/Reflection/Ripple zones and the item list (not found in a checkable source), CBRE $2,700–2,750, Chuan Park final sale at $2,640 psf, unit-mix label upgrade (ERA tentative mix not seen), showflat postal code.
+
+## 2026-12-21 · daily run
+- New corroborating source for the February 2027 launch window: Stacked Homes, "24 New Condos Could Launch In Singapore In 2027" (17 Dec 2026, https://stackedhomes.com/24-new-condos-launch-singapore) says the two Chuan Grove sites "will be launched together as the 1,056-unit One Chuan Grove in February 2027". Matches the site (Reported). No page changed; can be cited beside Huttons/EdgeProp at the next real launch update.
+- Not adopted: Huttons' expected top bid of $1,300–1,400 psf ppr for the third Chuan Grove site (Stacked Homes, 17 Dec 2026; single source). EdgeProp's 2027 outlook (18 Dec 2026) lists One Chuan Grove among four OCR mega launches (4,595 units, 44% of OCR supply) with no project-specific figures.
