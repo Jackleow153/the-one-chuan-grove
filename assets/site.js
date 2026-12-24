@@ -41,7 +41,7 @@
     var f=$("aff-form"); if(!f) return;
     function pv(rate,n,pmt){ return pmt*(1-Math.pow(1+rate,-n))/rate; }
     function run(){
-      var inc=+$("aff-income").value||0, debt=+$("aff-debt").value||0, funds=+$("aff-funds").value||0, age=+$("aff-age").value||35, psf=+$("aff-psf").value||2725;
+      var inc=+$("aff-income").value||0, debt=+$("aff-debt").value||0, funds=+$("aff-funds").value||0, age=+$("aff-age").value||35, psf=+$("aff-psf").value||2700;
       var years=Math.max(5,Math.min(30,65-age)), pmt=Math.max(0,.55*inc-debt);
       var loan=pv(.04/12,years*12,pmt), byLoan=loan/.75;
       var lo=0,hi=2e7; for(var i=0;i<60;i++){ var mid=(lo+hi)/2; if(.25*mid+bsd(mid)<=funds) lo=mid; else hi=mid; }

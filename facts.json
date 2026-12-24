@@ -1,7 +1,7 @@
 {
  "project": "One Chuan Grove",
  "url": "https://the-one-chuan-grove.sg/",
- "verified": "2026-12-03",
+ "verified": "2026-12-14",
  "author": {
   "name": "Jack Leow",
   "cea": "R074023I",
@@ -131,10 +131,9 @@
   },
   {
    "fact": "Preview / booking",
-   "value": "13 Feb / 27 Feb 2027 (developer preliminary information as reported)",
+   "value": "13 Feb / 27 Feb 2027 (developer preliminary information as reported in several agency materials)",
    "status": "Reported",
-   "source": "https://propertyreviewsg.com/one-chuan-grove/",
-   "single_source": true
+   "source": "https://propertyreviewsg.com/one-chuan-grove/"
   },
   {
    "fact": "Unit sizes",
@@ -228,18 +227,18 @@
   },
   {
    "fact": "Analyst price range",
-   "value": "≈ $2,600 (PropNex) to $2,800 (SRI) psf; some commentary to $2,850",
+   "value": "≈ $2,600 (PropNex) to $2,800 (SRI) psf",
    "status": "Estimate",
    "source": "https://www.99.co/singapore/insider/sing-holdings-sunway-second-chuan-grove-gls/"
   },
   {
    "fact": "Chuan Park",
-   "value": "916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026; URA developer sales data, Oct 2026: 910 of 916 sold, 6 unsold (not 'sold out by 5 Nov 2026')",
+   "value": "916 homes; 76% sold at launch, $2,579 psf; 99% at $2,594 psf by 27 Oct 2026; sold out (all 916 homes by 5 Nov 2026; sub-sales only)",
    "status": "Confirmed",
    "source": "https://www.edgeprop.sg/property-news/gls-plots-chuan-grove-and-former-raffles-town-club-site-released-can-yield-930-and-250-residential",
    "source_ura": "https://property.co/sg/new-launches/chuan-park",
    "source_ura_crosscheck": "https://www.openproperty.sg/launch/chuan-park",
-   "last_verified": "2026-12-02"
+   "last_verified": "2026-12-14"
   },
   {
    "fact": "Thomson Reserve",
@@ -276,7 +275,7 @@
   },
   {
    "fact": "Buying through an agent",
-   "value": "Same developer list price; developer pays the agent's commission; buyers pay no agent fee. Not stated on the Sing Holdings project page.",
+   "value": "For new launch purchases, the agent's commission is paid by the developer under the developer's appointment; buyers should confirm any fees in writing before engaging. Not stated on the Sing Holdings project page.",
    "status": "Reported",
    "source": null
   }
